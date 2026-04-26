@@ -1,0 +1,18 @@
+env: load .env
+env: export EXPO_PUBLIC_BACKEND_URL
+Starting project at C:\Users\steve\Reading-APP\frontend
+Starting Metro Bundler
+
+Metro error: Cannot read properties of undefined (reading 'get')
+
+  TypeError: Cannot read properties of undefined (reading 'get')
+    at getOrCreateMap (C:\Users\steve\Reading-APP\frontend\node_modules\metro\src\node-haste\DependencyGraph.js:28:20)
+    at DependencyGraph.resolveDependency (C:\Users\steve\Reading-APP\frontend\node_modules\metro\src\node-haste\DependencyGraph.js:243:25)
+    at C:\Users\steve\Reading-APP\frontend\node_modules\metro\src\lib\transformHelpers.js:163:21
+    at Server._resolveRelativePath (C:\Users\steve\Reading-APP\frontend\node_modules\metro\src\Server.js:1259:12)
+    at MetroBundlerDevServer.resolveRelativePathAsync (C:\Users\steve\Reading-APP\frontend\node_modules\@expo\cli\src\start\server\metro\MetroBundlerDevServer.ts:1875:12)
+    at MetroBundlerDevServer.metroLoadModuleContents (C:\Users\steve\Reading-APP\frontend\node_modules\@expo\cli\src\start\server\metro\MetroBundlerDevServer.ts:631:35)
+    at MetroBundlerDevServer.ssrLoadModuleContents (C:\Users\steve\Reading-APP\frontend\node_modules\@expo\cli\src\start\server\metro\MetroBundlerDevServer.ts:704:48)
+    at MetroBundlerDevServer.metroImportAsArtifactsAsync (C:\Users\steve\Reading-APP\frontend\node_modules\@expo\cli\src\start\server\metro\MetroBundlerDevServer.ts:560:21)
+    at MetroBundlerDevServer.getStaticResourcesAsync (C:\Users\steve\Reading-APP\frontend\node_modules\@expo\cli\src\start\server\metro\MetroBundlerDevServer.ts:433:12)
+    at async Promise.all (index 0)
