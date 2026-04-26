@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f3f3f4",
+                        "on-secondary-fixed": "#1c1c19",
+                        "secondary-fixed-dim": "#c9c6c2",
+                        "surface-tint": "#775a19",
+                        "outline-variant": "#d1c5b4",
+                        "on-primary-container": "#4e3700",
+                        "inverse-surface": "#2f3131",
+                        "secondary": "#5f5e5b",
+                        "primary-fixed-dim": "#e9c176",
+                        "on-tertiary-container": "#3a3b3b",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary": "#ffffff",
+                        "surface": "#f9f9f9",
+                        "inverse-primary": "#e9c176",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#ffdea5",
+                        "on-secondary-fixed-variant": "#474743",
+                        "surface-dim": "#dadada",
+                        "tertiary": "#5e5e5e",
+                        "on-surface-variant": "#4e4639",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "surface-variant": "#e2e2e2",
+                        "on-surface": "#1a1c1c",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary": "#775a19",
+                        "tertiary-container": "#a5a5a5",
+                        "outline": "#7f7667",
+                        "on-secondary-container": "#656461",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#f9f9f9",
+                        "on-primary-fixed": "#261900",
+                        "primary-container": "#c5a059",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "surface-container": "#eeeeee",
+                        "tertiary-fixed": "#e3e2e2",
+                        "secondary-fixed": "#e5e2dd",
+                        "on-background": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "secondary-container": "#e5e2dd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "32px",
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "section-padding": "120px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Noto Serif"],
+                        "body-md": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "headline-lg": ["Noto Serif"],
+                        "display-xl": ["Noto Serif"],
+                        "body-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+        }
+        .luxury-shadow {
+            box-shadow: 0 4px 40px rgba(197, 160, 89, 0.05);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#F8F5F2]/90 backdrop-blur-sm border-b border-stone-200/40 shadow-[0_4px_20px_rgba(197,160,89,0.03)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-12 h-24">
+<div class="text-2xl font-serif italic tracking-tighter text-stone-900">AETHELGARD</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="font-serif text-sm tracking-widest uppercase text-stone-500 hover:text-[#C5A059] transition-colors duration-500 ease-out" href="#">Philosophy</a>
+<a class="font-serif text-sm tracking-widest uppercase text-stone-900 border-b border-[#C5A059] pb-1" href="#">Advisory</a>
+<a class="font-serif text-sm tracking-widest uppercase text-stone-500 hover:text-[#C5A059] transition-colors duration-500 ease-out" href="#">Insights</a>
+<a class="font-serif text-sm tracking-widest uppercase text-stone-500 hover:text-[#C5A059] transition-colors duration-500 ease-out" href="#">Global Offices</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-8 py-3 font-serif text-sm tracking-widest uppercase transition-all duration-300 hover:opacity-90">Inquire</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="pt-48 pb-32 bg-surface-container-lowest relative overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-10">
+<img class="w-full h-full object-cover" data-alt="Modern architectural glass facade of a Manhattan skyscraper reflecting the clear blue sky with subtle golden morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArMTeXTjUQt7kVs9PnC14ywEecqTIqBQPITKz41t_yh6tA294yHq017Nu5OvH0P6Ms6xt58cR4cNR8z5iT03Gi_tGwD2nQVxkMT6nPQZB58TRgmnJ3mmmavh7d_wYSRBqMoOY0QqSjZCnVDqcWjSL9VfVF1ccB_gSlrn8jo3fFpBwqh8YQQW9sTWlvvho05ACQLfFtvDWhSum_x8JQm1zko2Mr948mFG2K_Y2ikSEvZ2GrCzkDtwaqgF1OV35wfINOHL5jW5kDHO0"/>
+</div>
+<div class="max-w-7xl mx-auto px-12 relative z-10">
+<div class="max-w-3xl">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] block mb-6">Nexus AI Horizon</span>
+<h1 class="font-display-xl text-display-xl text-on-surface mb-8">AI Strategy &amp; Integration</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl leading-relaxed">
+                    Bespoke roadmaps for NYC's executive leadership. We transform complexity into competitive advantage through surgical intelligence integration and architectural foresight.
+                </p>
+<div class="mt-12 flex gap-8 items-center">
+<div class="w-24 h-[1px] bg-outline-variant"></div>
+<span class="font-serif italic text-stone-500">Excellence in Deployment</span>
+</div>
+</div>
+</div>
+</header>
+<!-- In-depth Service Overview -->
+<section class="py-32 bg-white">
+<div class="max-w-7xl mx-auto px-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-start">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-8">Auditing the Corporate Ecosystem</h2>
+<p class="text-secondary mb-6">Our methodology begins with a deep-tissue audit of your existing legacy workflows. We don't just add technology; we refine the very fabric of your operational logic.</p>
+<p class="text-secondary">Through collaborative discovery, we identify the high-leverage nodes within your organization where AI can catalyze exponential growth without disrupting the cultural equilibrium of your workforce.</p>
+</div>
+<div class="relative pt-12">
+<img class="w-full aspect-[4/5] object-cover luxury-shadow" data-alt="Interior of a luxury corporate boardroom with minimalist furniture, large windows overlooking a city skyline, and soft atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA463pVeC2_0EN2Fp_MP1boV5IUAJ8Wuqu1_MtrJ8NofG1IU4blZt1g7noVXuFI1R6QSYtbOFj1uU1BeAdJ6pYalQlnw2WewF0JgMWPOOGphit4U6oDlkoOviYkocH92qkzPvS40h-A4OrEc2f2ha7hIkt6pOXOUxC_8ckd_O7M18Ifa4tMbkHlc7KOA_I90_yqNumBCZnkdNwuJPv7JrUSI6ELymcphjLfI5j6pAZ3nUZvbvF27XhAYHWoAmsuIWQrjLOcv2Ael0s"/>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-low p-10 max-w-xs border border-outline-variant">
+<p class="font-serif italic text-stone-700">"We embed intelligence into the foundations, ensuring stability precedes scale."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Benefits -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-12">
+<div class="text-center mb-20">
+<h2 class="font-headline-lg text-headline-lg mb-4">Strategic Advantages</h2>
+<div class="w-16 h-1 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Benefit 1 -->
+<div class="bg-white p-12 luxury-shadow flex flex-col items-start transition-transform hover:-translate-y-2 duration-500">
+<span class="material-symbols-outlined text-primary mb-6" style="font-size: 40px;">bolt</span>
+<h3 class="font-headline-md text-headline-md text-[24px] mb-4">Operational Velocity</h3>
+<p class="text-secondary">Accelerating decision-making cycles from days to milliseconds through predictive modeling and automated analytical synthesis.</p>
+</div>
+<!-- Benefit 2 -->
+<div class="bg-white p-12 luxury-shadow flex flex-col items-start transition-transform hover:-translate-y-2 duration-500">
+<span class="material-symbols-outlined text-primary mb-6" style="font-size: 40px;">shield_with_heart</span>
+<h3 class="font-headline-md text-headline-md text-[24px] mb-4">Strategic Resilience</h3>
+<p class="text-secondary">Future-proofing your market position against disruptive forces by building adaptive, self-optimizing business infrastructures.</p>
+</div>
+<!-- Benefit 3 -->
+<div class="bg-white p-12 luxury-shadow flex flex-col items-start transition-transform hover:-translate-y-2 duration-500">
+<span class="material-symbols-outlined text-primary mb-6" style="font-size: 40px;">token</span>
+<h3 class="font-headline-md text-headline-md text-[24px] mb-4">Data Sovereignty</h3>
+<p class="text-secondary">Ensuring your proprietary insights remain your own, protected by enterprise-grade security and ethical AI governance protocols.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Case Study Snippets -->
+<section class="py-32 bg-white">
+<div class="max-w-7xl mx-auto px-12">
+<div class="border border-stone-200 p-16 relative">
+<span class="font-label-sm text-primary uppercase tracking-widest absolute -top-3 left-16 bg-white px-4">Success Story: Manhattan Wealth Management</span>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-8 leading-tight">From Fragmented Data to Unified Intelligence</h2>
+<div class="space-y-12">
+<div>
+<h4 class="font-label-sm uppercase tracking-widest text-stone-400 mb-2">Before</h4>
+<p class="text-secondary italic">"Our partners were spending 40% of their time synthesizing quarterly reports from disparate siloed databases."</p>
+</div>
+<div>
+<h4 class="font-label-sm uppercase tracking-widest text-primary mb-2">The After</h4>
+<p class="font-headline-md text-[24px]">Real-time generative dashboards reduced synthesis time to <span class="text-primary">minutes</span>, increasing client-facing time by 300%.</p>
+</div>
+</div>
+</div>
+<div class="relative">
+<img class="w-full aspect-video object-cover" data-alt="A clean, minimalist high-end office space with a large monitor showing elegant gold-toned data visualizations and charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqlpbHk_lVn-lAO2uEqWStLfjj0lGDHX_EfsXMxb9-X6h2i48OqF0c4JQBkon420RBLcqDvUw-eZ5tvCWji97VVdZma6V4r61AIr2ON3SAbCW5HmbtDRedbKmiwRZY9aLn-JrixyDHwa664S6n8b7HBbJsY4EG-NgXnCCw46RCyED57xNzxyQGEAwUB5U_0-aqqjayvvIJSr9GBLdFnsrLck3bHLmS_qlSFHq60M___tutEch20qlYxidRHXM8_v6IhNmpKrf3FU8"/>
+<div class="absolute inset-0 border-[16px] border-surface-container-low translate-x-4 translate-y-4 -z-10"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 bg-stone-900 text-white text-center">
+<div class="max-w-4xl mx-auto px-12">
+<h2 class="font-display-xl text-headline-lg mb-8">Secure Your Competitive Edge</h2>
+<p class="font-body-lg text-stone-400 mb-12 max-w-2xl mx-auto">The window for pioneering integration is closing. Join the select few NYC firms defining the next era of industrial intelligence.</p>
+<button class="bg-primary-container text-on-primary-container px-12 py-5 font-serif text-sm tracking-[0.2em] uppercase transition-all duration-500 hover:bg-[#D4AF37] hover:scale-105">
+                Schedule a Private Consultation
+            </button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#F8F5F2] border-t border-stone-200">
+<div class="max-w-7xl mx-auto px-12 py-20 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-lg font-serif italic text-stone-900">AETHELGARD</div>
+<div class="flex gap-8">
+<a class="font-serif text-xs tracking-wide text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">Privacy</a>
+<a class="font-serif text-xs tracking-wide text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">Terms</a>
+<a class="font-serif text-xs tracking-wide text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">Regulatory Disclosure</a>
+<a class="font-serif text-xs tracking-wide text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">Ethics Charter</a>
+</div>
+<p class="font-serif text-xs tracking-wide text-stone-500">© 2024 Aethelgard Global Strategy Group. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

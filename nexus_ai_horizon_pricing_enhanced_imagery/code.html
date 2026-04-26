@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#c5a059",
+                    "surface-tint": "#775a19",
+                    "inverse-on-surface": "#f0f1f1",
+                    "on-secondary-fixed": "#1c1c19",
+                    "surface": "#f9f9f9",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#474743",
+                    "secondary-fixed-dim": "#c9c6c2",
+                    "surface-variant": "#e2e2e2",
+                    "on-surface": "#1a1c1c",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#4e4639",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "surface-container": "#eeeeee",
+                    "surface-dim": "#dadada",
+                    "secondary-fixed": "#e5e2dd",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-tertiary-container": "#3a3b3b",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#e9c176",
+                    "on-secondary-container": "#656461",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#e3e2e2",
+                    "tertiary": "#5e5e5e",
+                    "outline-variant": "#d1c5b4",
+                    "secondary": "#5f5e5b",
+                    "tertiary-container": "#a5a5a5",
+                    "inverse-surface": "#2f3131",
+                    "surface-container-low": "#f3f3f4",
+                    "on-primary-fixed": "#261900",
+                    "on-background": "#1a1c1c",
+                    "surface-bright": "#f9f9f9",
+                    "primary": "#775a19",
+                    "secondary-container": "#e5e2dd",
+                    "primary-fixed-dim": "#e9c176",
+                    "error": "#ba1a1a",
+                    "outline": "#7f7667",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "surface-container-high": "#e8e8e8",
+                    "primary-fixed": "#ffdea5",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#4e3700",
+                    "background": "#f9f9f9",
+                    "on-tertiary-fixed-variant": "#464747"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-padding": "120px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "gutter": "32px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Noto Serif"],
+                    "display-xl": ["Noto Serif"],
+                    "label-sm": ["Manrope"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-md": ["Manrope"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .luxury-shadow {
+            box-shadow: 0 10px 30px rgba(197, 160, 89, 0.03);
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+        }
+        .img-overlay-gold {
+            position: relative;
+        }
+        .img-overlay-gold::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, rgba(253, 252, 251, 0.9), rgba(253, 252, 251, 0.4));
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- TopAppBar -->
+<header class="fixed w-full top-0 z-50 bg-[#FDFCFB]/90 backdrop-blur-md border-b border-stone-200/50 shadow-[0_10px_30px_rgba(197,160,89,0.03)]">
+<div class="max-w-7xl mx-auto px-8 flex justify-between items-center h-24">
+<a class="text-2xl font-bold tracking-tighter text-stone-900 font-headline-md" href="../index.html">Nexus AI Horizon</a>
+<nav class="hidden md:flex items-center space-x-12">
+<a class="font-body-md text-stone-500 font-medium hover:text-[#C5A059] transition-colors duration-300" href="../what_we_do_nexus_ai_horizon/code.html">Expertise</a>
+<a class="font-body-md text-stone-500 font-medium hover:text-[#C5A059] transition-colors duration-300" href="../our_approach_nexus_ai_horizon_1/code.html">Approach</a>
+<a class="font-body-md text-stone-900 border-b-2 border-[#C5A059] pb-1 font-medium transition-colors duration-300" href="#">Pricing</a>
+<a class="font-body-md text-stone-500 font-medium hover:text-[#C5A059] transition-colors duration-300" href="../case_study_thorne_co/code.html">Case Studies</a>
+<a class="font-body-md text-stone-500 font-medium hover:text-[#C5A059] transition-colors duration-300" href="../about_nexus_ai_horizon_updated_story/code.html">About</a>
+</nav>
+<div class="flex items-center space-x-6">
+<a href="../schedule_a_private_consultation_nexus_ai_horizon_1/code.html" class="bg-[#C5A059] text-white px-8 py-3 font-label-sm uppercase tracking-widest hover:bg-primary transition-all duration-300 shadow-sm">Request Advisory</a>
+</div>
+</div>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[60vh] flex items-center px-8 overflow-hidden bg-[#FDFCFB]">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover object-center opacity-30" data-alt="high-end minimalist boardroom in NYC with morning sunlight casting soft shadows and champagne tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAile8LE0dNZ78haZquQ8SAOYaUEuUC5XKgHSCOwXhwQUJWzY7tP9_dNkdAKNgpuIc7ndxNZqqz3Jr_Ecx5jhEeVJFoicRsc6fu5vXPsfT-iWHtxx_Q9YFEGFAHqwXPhgGk8_GDqpz2HU82med7Bf5tjYZeu5gWEOljvINjes9S16QCyZ7XhsQYSAzUdWCk3E7mGG-0DAxrEnGADEPBnN74M4ZlNH-DDwh8bo74fFCxGkgQzNqKsNZSIGMG5V-vbUFImV5wjFdUN0"/>
+</div>
+<div class="max-w-7xl mx-auto relative z-10 text-center w-full">
+<span class="font-label-sm text-primary uppercase tracking-[0.3em] mb-6 block">Strategic Investment</span>
+<h1 class="font-display-xl text-stone-900 mb-8 max-w-4xl mx-auto">Investment in Excellence</h1>
+<p class="font-body-lg text-stone-600 max-w-2xl mx-auto leading-relaxed">
+                    Elevate your enterprise with bespoke AI architecture and executive-level advisory. We partner with leaders to transform technological potential into market dominance.
+                </p>
+</div>
+</section>
+<!-- Pricing Tiers -->
+<section class="py-24 px-8 bg-white">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Advisory Tier -->
+<div class="bg-[#FDFCFB] p-12 luxury-shadow flex flex-col border border-stone-100 group hover:-translate-y-2 transition-transform duration-500">
+<div class="mb-12">
+<h3 class="font-headline-md text-stone-900 mb-4">Advisory</h3>
+<p class="font-body-md text-stone-400 mb-8">Quarterly strategic alignment for executive teams.</p>
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-headline-md text-stone-900">$12,500</span>
+<span class="font-label-sm text-stone-400 uppercase">/ Month</span>
+</div>
+</div>
+<ul class="space-y-6 mb-12 flex-grow">
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle">check_circle</span>
+                            Monthly Strategic Review
+                        </li>
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle">check_circle</span>
+                            Risk Assessment Matrix
+                        </li>
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle">check_circle</span>
+                            Vendor Selection Support
+                        </li>
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle">check_circle</span>
+                            Priority Email Support
+                        </li>
+</ul>
+<button class="w-full border border-stone-200 py-4 font-label-sm uppercase tracking-widest hover:bg-stone-50 transition-colors duration-300">Inquire Now</button>
+</div>
+<!-- Implementation Tier (Featured) -->
+<div class="bg-[#FDFCFB] p-12 luxury-shadow flex flex-col border-2 border-[#C5A059] relative transform lg:scale-105 z-10 group">
+<div class="absolute top-0 right-12 -translate-y-1/2 bg-[#C5A059] text-white px-6 py-2 font-label-sm uppercase tracking-widest">Most Popular</div>
+<div class="mb-12">
+<h3 class="font-headline-md text-stone-900 mb-4">Implementation</h3>
+<p class="font-body-md text-stone-400 mb-8">Active deployment of AI frameworks and governance.</p>
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-headline-md text-stone-900">$28,000</span>
+<span class="font-label-sm text-stone-400 uppercase">/ Month</span>
+</div>
+</div>
+<ul class="space-y-6 mb-12 flex-grow">
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Full Infrastructure Design
+                        </li>
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Custom ML Model Training
+                        </li>
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Operational Scaling Audit
+                        </li>
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Weekly Sync &amp; Optimization
+                        </li>
+</ul>
+<button class="w-full bg-[#C5A059] text-white py-4 font-label-sm uppercase tracking-widest hover:bg-primary transition-colors duration-300 shadow-md">Select Tier</button>
+</div>
+<!-- Enterprise Tier -->
+<div class="bg-[#FDFCFB] p-12 luxury-shadow flex flex-col border border-stone-100 group hover:-translate-y-2 transition-transform duration-500">
+<div class="mb-12">
+<h3 class="font-headline-md text-stone-900 mb-4">Enterprise</h3>
+<p class="font-body-md text-stone-400 mb-8">A complete, embedded AI division for global firms.</p>
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-headline-md text-stone-900">Custom</span>
+<span class="font-label-sm text-stone-400 uppercase">/ Annual</span>
+</div>
+</div>
+<ul class="space-y-6 mb-12 flex-grow">
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle">check_circle</span>
+                            Unlimited Advisory Hours
+                        </li>
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle">check_circle</span>
+                            Private Sovereign AI Cloud
+                        </li>
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle">check_circle</span>
+                            Talent Pipeline Development
+                        </li>
+<li class="flex items-start gap-4 font-body-md text-stone-600">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="check_circle">check_circle</span>
+                            Global On-Site Deployment
+                        </li>
+</ul>
+<button class="w-full border border-stone-200 py-4 font-label-sm uppercase tracking-widest hover:bg-stone-50 transition-colors duration-300">Contact Sales</button>
+</div>
+</div>
+</section>
+<!-- Split Content Section -->
+<section class="bg-[#FDFCFB] overflow-hidden">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center">
+<div class="lg:w-1/2 p-12 lg:p-24">
+<h2 class="font-headline-lg text-stone-900 mb-8">Uncompromising Standards</h2>
+<p class="font-body-md text-stone-500 mb-8">Our approach integrates elite architectural precision with executive business intelligence. We don't just solve technical problems; we secure competitive futures.</p>
+<div class="flex items-center gap-6">
+<div class="h-px w-12 bg-[#C5A059]"></div>
+<span class="font-label-sm uppercase tracking-widest text-primary">The Nexus Methodology</span>
+</div>
+</div>
+<div class="lg:w-1/2 h-[500px] w-full">
+<img class="w-full h-full object-cover" data-alt="confident female executive leading a high-level meeting in a bright sunlit office suite with modern glass architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwt5XpIQ0bgR1ocY2z4Yhezz59595IEOHdNpaq1UF7WUaWsTgYjp7gaU13sR6zYpbDQ7IFCEr6XfNQcaaQdFXzGqHGhOdlANtNM-bR0-1Se3QpTJiIw7jRq1K4_zHbgk80-wr0WKyOOC2gqGHSdnCu3HjB5po1jtyJiBXHMtAD3byKyJseaPmpFB-F4d9owOTDXbbJyQdvXfsldGBEQ8sFT2ZJrEqLLH5q-uW-xcrrCzxh8j565YZSfPDadtEgjPVHfqC3QvCkCwE"/>
+</div>
+</div>
+</section>
+<!-- Comparison Table -->
+<section class="py-32 px-8 bg-white">
+<div class="max-w-5xl mx-auto">
+<h2 class="font-headline-lg text-stone-900 mb-16 text-center">The Nexus Standards</h2>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="border-b border-stone-200">
+<th class="py-8 font-label-sm text-stone-400 uppercase tracking-widest">Feature Scope</th>
+<th class="py-8 font-label-sm text-stone-900 uppercase tracking-widest">Advisory</th>
+<th class="py-8 font-label-sm text-stone-900 uppercase tracking-widest">Implementation</th>
+<th class="py-8 font-label-sm text-stone-900 uppercase tracking-widest">Enterprise</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-stone-100">
+<tr>
+<td class="py-8 font-body-md text-stone-900">Dedicated Advisor</td>
+<td class="py-8 font-body-md text-stone-500">Shared</td>
+<td class="py-8 font-body-md text-stone-500 font-semibold">Primary Lead</td>
+<td class="py-8 font-body-md text-stone-500 font-semibold">Dedicated Team</td>
+</tr>
+<tr>
+<td class="py-8 font-body-md text-stone-900">Custom AI Development</td>
+<td class="py-8"><span class="material-symbols-outlined text-stone-300" data-icon="horizontal_rule">horizontal_rule</span></td>
+<td class="py-8"><span class="material-symbols-outlined text-[#C5A059]" data-icon="check">check</span></td>
+<td class="py-8 font-body-md text-stone-500 font-semibold">Bespoke Full-Stack</td>
+</tr>
+<tr>
+<td class="py-8 font-body-md text-stone-900">Governance Frameworks</td>
+<td class="py-8 font-body-md text-stone-500">Standard</td>
+<td class="py-8 font-body-md text-stone-500">Advanced</td>
+<td class="py-8 font-body-md text-stone-500 font-semibold">Customized Policy</td>
+</tr>
+<tr>
+<td class="py-8 font-body-md text-stone-900">Response Time</td>
+<td class="py-8 font-body-md text-stone-500">24 Hours</td>
+<td class="py-8 font-body-md text-stone-500">4 Hours</td>
+<td class="py-8 font-body-md text-stone-500 font-semibold">Immediate / 24/7</td>
+</tr>
+<tr>
+<td class="py-8 font-body-md text-stone-900">Board Reporting</td>
+<td class="py-8 font-body-md text-stone-500">Quarterly</td>
+<td class="py-8 font-body-md text-stone-500">Monthly</td>
+<td class="py-8 font-body-md text-stone-500 font-semibold">Real-time</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="relative py-32 px-8 bg-[#FDFCFB]">
+<div class="max-w-4xl mx-auto relative z-10">
+<h2 class="font-headline-lg text-stone-900 mb-20 text-center">Investment Considerations</h2>
+<div class="space-y-12">
+<div class="grid md:grid-cols-3 gap-8 border-b border-stone-200 pb-12">
+<div class="md:col-span-1">
+<h4 class="font-headline-md text-stone-800 text-xl">ROI Timeline</h4>
+</div>
+<div class="md:col-span-2">
+<p class="font-body-md text-stone-500">Most partners see foundational efficiency gains within 90 days. Strategic market positioning and complex automation impacts are typically measured over a 12 to 18-month horizon.</p>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8 border-b border-stone-200 pb-12">
+<div class="md:col-span-1">
+<h4 class="font-headline-md text-stone-800 text-xl">Implementation Depth</h4>
+</div>
+<div class="md:col-span-2">
+<p class="font-body-md text-stone-500">Our team works directly within your infrastructure. We don't just provide a report; we embed the technology and train your leadership to sustain it independently.</p>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8 border-b border-stone-200 pb-12">
+<div class="md:col-span-1">
+<h4 class="font-headline-md text-stone-800 text-xl">Confidentiality</h4>
+</div>
+<div class="md:col-span-2">
+<p class="font-body-md text-stone-500">All Enterprise engagements include strict intellectual property protections and can be deployed in "air-gapped" private cloud environments to ensure total data sovereignty.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-48 px-8 bg-white relative overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-15" data-alt="ultra-modern glass architectural detail of a high-rise office building reflecting a warm sunset with gold and champagne hues" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFB3mI-Py4qsUQHKBTy92y4wdUxnwXP2D3ZPiYl0IG_UhPchgnmz76skZKCc_knmnMC5GfewUhq-eRaiGCP_f95iyUwM3po4Dkp256vMCN0tr6ZhbHqpW_DQLV7fMamzeHw7p2N2EbV_8Zhaj2eAVS1u3RJxpGNeeK2qJqiKYjUX8i0xI5GL7-o5v_6qwTM-2Goy0SDOLhK7aFwbhq3fcyiUYxw3g675xN59_9cIKUMbhggFFshY3oY0s1y1xKseocAG1qlXmsGhk"/>
+</div>
+<div class="max-w-4xl mx-auto text-center relative z-10">
+<h2 class="font-display-xl text-stone-900 mb-8">Begin Your Transformation</h2>
+<p class="font-body-lg text-stone-600 mb-12 max-w-2xl mx-auto">
+                    We accept a limited number of new partnerships each quarter to ensure the highest standard of service.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<a href="../schedule_a_private_consultation_nexus_ai_horizon_1/code.html" class="bg-[#C5A059] text-white px-12 py-5 font-label-sm uppercase tracking-widest hover:bg-primary transition-all duration-300 shadow-xl inline-block">Apply for a Strategic Assessment</a>
+<a href="../case_study_thorne_co/code.html" class="border border-stone-300 text-stone-800 px-12 py-5 font-label-sm uppercase tracking-widest hover:bg-stone-50 transition-all duration-300 inline-block">View Client Results</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-32 border-t border-stone-200/60 bg-white">
+<div class="max-w-7xl mx-auto py-24 px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<a class="text-lg font-semibold text-stone-800 font-headline-md" href="../index.html">Nexus AI Horizon</a>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="font-label-sm text-stone-400 uppercase tracking-widest hover:text-[#C5A059] underline-offset-8 hover:underline transition-all duration-500" href="../about_nexus_ai_horizon_updated_story/code.html">About</a>
+<a class="font-label-sm text-stone-400 uppercase tracking-widest hover:text-[#C5A059] underline-offset-8 hover:underline transition-all duration-500" href="../our_approach_nexus_ai_horizon_1/code.html">Approach</a>
+<a class="font-label-sm text-stone-400 uppercase tracking-widest hover:text-[#C5A059] underline-offset-8 hover:underline transition-all duration-500" href="../case_study_thorne_co/code.html">Case Studies</a>
+<a class="font-label-sm text-stone-400 uppercase tracking-widest hover:text-[#C5A059] underline-offset-8 hover:underline transition-all duration-500" href="../schedule_a_private_consultation_nexus_ai_horizon_1/code.html">Contact</a>
+</nav>
+<div class="font-label-sm text-stone-400 uppercase tracking-widest">© 2025 Nexus AI Horizon. All rights reserved.</div>
+</div>
+</footer>
+</body></html>

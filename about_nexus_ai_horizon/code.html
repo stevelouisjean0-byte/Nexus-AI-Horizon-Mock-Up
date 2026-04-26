@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Noto+Serif:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#656461",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2f3131",
+                    "outline-variant": "#d1c5b4",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#c5a059",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#e8e8e8",
+                    "primary-fixed": "#ffdea5",
+                    "primary": "#775a19",
+                    "on-background": "#1a1c1c",
+                    "surface-bright": "#f9f9f9",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#e9c176",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "secondary-fixed-dim": "#c9c6c2",
+                    "inverse-primary": "#e9c176",
+                    "on-primary": "#ffffff",
+                    "secondary": "#5f5e5b",
+                    "surface": "#f9f9f9",
+                    "on-secondary-fixed-variant": "#474743",
+                    "surface-container-low": "#f3f3f4",
+                    "background": "#f9f9f9",
+                    "on-primary-fixed": "#261900",
+                    "tertiary": "#5e5e5e",
+                    "on-secondary-fixed": "#1c1c19",
+                    "inverse-on-surface": "#f0f1f1",
+                    "tertiary-container": "#a5a5a5",
+                    "secondary-container": "#e5e2dd",
+                    "on-surface": "#1a1c1c",
+                    "on-surface-variant": "#4e4639",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-fixed": "#e3e2e2",
+                    "secondary-fixed": "#e5e2dd",
+                    "on-primary-container": "#4e3700",
+                    "surface-dim": "#dadada",
+                    "on-tertiary-container": "#3a3b3b",
+                    "surface-tint": "#775a19",
+                    "outline": "#7f7667",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "surface-container": "#eeeeee"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-padding": "120px",
+                    "gutter": "32px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["Noto Serif"],
+                    "display-xl": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px rgba(232, 228, 222, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-stone-100">
+<div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="text-xl font-serif tracking-tighter uppercase text-stone-900">Nexus AI Horizon</div>
+<nav class="hidden md:flex items-center space-x-10">
+<a class="text-stone-500 hover:text-stone-900 transition-all duration-500 ease-out font-label-sm text-label-sm" href="#">Insights</a>
+<a class="text-stone-500 hover:text-stone-900 transition-all duration-500 ease-out font-label-sm text-label-sm" href="#">Services</a>
+<a class="text-stone-500 hover:text-stone-900 transition-all duration-500 ease-out font-label-sm text-label-sm" href="#">Portfolio</a>
+<a class="text-stone-900 border-b border-stone-900 pb-1 font-label-sm text-label-sm" href="#">About</a>
+<a class="text-stone-500 hover:text-stone-900 transition-all duration-500 ease-out font-label-sm text-label-sm" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="bg-primary-container text-white px-8 py-3 font-label-sm text-label-sm hover:opacity-80 transition-all duration-300 ease-out uppercase tracking-widest">Enquire</button>
+</div>
+</div>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="max-w-[1280px] mx-auto px-gutter grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 z-10">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] mb-6 block">Strategic Positioning</span>
+<h1 class="font-display-xl text-display-xl text-stone-900 mb-8 leading-[1.05]">Architecting Intelligence for the Modern Executive.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-10">In an era of automated noise, true distinction is found in precision. We bridge the critical divide between raw artificial intelligence and elite business strategy.</p>
+<div class="flex items-center gap-8">
+<button class="border border-stone-900 px-10 py-4 font-label-sm text-label-sm hover:bg-stone-900 hover:text-white transition-all duration-500">Read the Manifesto</button>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] bg-stone-100 overflow-hidden editorial-shadow">
+<img alt="Executive Boardroom" class="w-full h-full object-cover grayscale-[20%]" data-alt="Modern high-end executive boardroom in NYC with large windows, bright morning sunlight, and minimalist warm wood furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbx26Ku6xqEc5p3CRosKF6NXB8L4pzHi4DfSUxRrBk325iqad6TUcPp3WlT2DebCrseRUEfSaogmrk68ABT2LMrQLd5iBsvjFqkpSpnCG54IxFBa5eCSNYhf_w75EGQ_44mD_vzslWQdR24RIECCQVCfP311NOxuQRWxfV4E2JNRc8VUXGuVpsEqtPG_ejdjDRM82t20fxQoeutH5-3qYiExqTs9gjW5sK_Qmm7ss76_-IZck-mqYj82lgfU6ZtmG4tm4fCZNEMDA"/>
+</div>
+<div class="absolute -bottom-10 -left-10 bg-primary-container p-12 hidden xl:block">
+<span class="material-symbols-outlined text-white text-5xl">architecture</span>
+</div>
+</div>
+</div>
+</section>
+<!-- The Genesis Section -->
+<section class="py-[120px] bg-white">
+<div class="max-w-[1280px] mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-start">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-stone-900 mb-8">The Genesis: Why We Exist.</h2>
+<div class="space-y-6 font-body-lg text-body-lg text-on-surface-variant">
+<p>Nexus AI Horizon was founded on a singular observation: the tools of the future are being wielded with the philosophies of the past. While the world races to automate, the elite race to differentiate.</p>
+<p>We realized that executive leadership doesn't need more data—it needs more clarity. Our firm was built to serve as the intellectual bridge, translating the chaotic potential of AI into surgical competitive advantages.</p>
+</div>
+</div>
+<div class="border-l border-stone-100 pl-12 py-4">
+<blockquote class="font-headline-md text-headline-md text-stone-800 italic mb-6">
+                            "Distinction is the only currency that appreciates in an automated economy."
+                        </blockquote>
+<cite class="font-label-sm text-label-sm uppercase tracking-widest text-primary not-italic">— The Nexus Founding Principle</cite>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Philosophy (Bento Grid Style) -->
+<section class="py-[120px] bg-stone-50">
+<div class="max-w-[1280px] mx-auto px-gutter">
+<div class="text-center mb-20">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] mb-4 block">Methodology</span>
+<h2 class="font-headline-lg text-headline-lg text-stone-900">High-Touch, Not High-Volume.</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Philosophy Card 1 -->
+<div class="bg-white p-12 editorial-shadow border border-stone-100 flex flex-col justify-between h-full">
+<div>
+<span class="material-symbols-outlined text-primary mb-6 text-3xl">draw</span>
+<h3 class="font-headline-md text-headline-md mb-4">Bespoke Blueprinting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">No generic templates. Every strategy is hand-crafted to align with your unique market positioning and corporate heritage.</p>
+</div>
+</div>
+<!-- Philosophy Card 2 -->
+<div class="bg-white p-12 editorial-shadow border border-stone-100 flex flex-col justify-between h-full">
+<div>
+<span class="material-symbols-outlined text-primary mb-6 text-3xl">person_pin_circle</span>
+<h3 class="font-headline-md text-headline-md mb-4">Direct Access</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We eliminate the middle-man. You work directly with senior architects who possess both technical depth and business acumen.</p>
+</div>
+</div>
+<!-- Philosophy Card 3 -->
+<div class="bg-white p-12 editorial-shadow border border-stone-100 flex flex-col justify-between h-full">
+<div>
+<span class="material-symbols-outlined text-primary mb-6 text-3xl">verified</span>
+<h3 class="font-headline-md text-headline-md mb-4">Human Oversight</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">While we architect AI systems, every recommendation is vetted by human intelligence to ensure ethical and cultural alignment.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Selective Partnership (Exclusion Section) -->
+<section class="py-[120px] bg-stone-900 text-white overflow-hidden relative">
+<div class="max-w-[1280px] mx-auto px-gutter relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="aspect-square bg-stone-800 overflow-hidden">
+<img alt="Luxury Architecture" class="w-full h-full object-cover opacity-60" data-alt="Minimalist luxury skyscraper architectural detail during daytime, sharp clean lines against a clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBwksc-E-qQF-ieNbLbhlnbY4FwFNB32kmALjyQYugAadbDOyI_MYqD-TRUJIldsDgCLYkSrOQS3ucI6K7_b4JBGgp01UUDuo_CT2PrNCdf6qIUuCLfId0v25Zxw1NFajAvHQTk0hNtJShrlzMT4pPozKYN22hU_tXqZXR-pgKmurdy_s2qV_Z-hptKq6dvLpHLz2b9psCKxwX1K7KfclMlPcX8rzTaY6TiTvxERxV3tejwdhLlYC0qGp9efk7GYSpQp94dI-aMhY"/>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-primary-container uppercase tracking-[0.2em] mb-6 block">Curation</span>
+<h2 class="font-headline-lg text-headline-lg mb-8">Selective Partnership: Who We Are Not For.</h2>
+<p class="font-body-lg text-body-lg text-stone-400 mb-10 leading-relaxed">Nexus AI Horizon is a specialist firm, not a general utility. We purposefully limit our intake to ensure the integrity of our output.</p>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container mt-1">close</span>
+<div>
+<h4 class="font-body-lg font-semibold text-white">Efficiency Seekers</h4>
+<p class="text-stone-400 font-body-md">We do not provide low-cost automation for the sake of volume. We focus on transformative value, not marginal gains.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container mt-1">close</span>
+<div>
+<h4 class="font-body-lg font-semibold text-white">Hands-Off Implementation</h4>
+<p class="text-stone-400 font-body-md">Partnership requires engagement. We do not work with organizations looking for a "set it and forget it" solution.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container mt-1">close</span>
+<div>
+<h4 class="font-body-lg font-semibold text-white">Template Addicts</h4>
+<p class="text-stone-400 font-body-md">If you are looking for the same software suite as your competitors, we are likely not the right fit.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Executive Leadership Section -->
+<section class="py-[120px] bg-white">
+<div class="max-w-[1280px] mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] mb-4 block">Leadership</span>
+<h2 class="font-headline-lg text-headline-lg text-stone-900">Elite Expertise.</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Leader 1 -->
+<div class="group">
+<div class="aspect-[3/4] bg-stone-100 mb-6 overflow-hidden relative">
+<img alt="Executive portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Confident male executive in a well-tailored light gray suit standing in a bright sunlit office hall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8zzO3p4yMZ2pD6RAuDJgqNcG9IqqL8TyS9_mSxTL9eDMZrF4HXMtaJsdHytPZTT3b788pdY83gqb5gXJ9ovoPs_sq-ubVloDnIaV5H1JHRy4RS9814OEXiAFvdY7rfErGrf-_Wg579qlfXWtxj1OLJnF1a4JsBcze9LG7y3pBRzrvI_bnPTVV1HNGnrv4nvFxi-WeQotbiOX_N8i8CcFTCWMri9U1NI_z3DXx6s2GfQDoeF6dd57HsrjTx2IYG3DuniBC_ExIRyU"/>
+</div>
+<h4 class="font-headline-md text-headline-md text-stone-900 text-xl">Julian Vane</h4>
+<p class="font-label-sm text-label-sm text-stone-500 uppercase tracking-widest">Managing Partner</p>
+</div>
+<!-- Leader 2 -->
+<div class="group">
+<div class="aspect-[3/4] bg-stone-100 mb-6 overflow-hidden relative">
+<img alt="Executive portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Female executive with a poised expression in a modern white office setting, wearing professional neutral attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKw3Z1E7dSuoJHW4CYSd-HysNYbnH1KHA9OJIZv4uxwOA0UbRWQKl7p1pb2qR6PYlvraqWM6-Tq2REITPADCuWP_Ii-0EyrUCccqL4FMnHyMghj_Omuqab4JhW3Xo-gN6h-VBgvF0WPlRO-zdyw0G3J1qMVpBNLOFS8Sa9Z3TRnsu0LCG9PwmSn4Zx7H0rhUnoDp4d6G3HVKk_pCXRXdECIlUyUOU2IZLtjn9OzBVmhHSjstNWzTLLvfSV27aekpXa2asl5IeUAUs"/>
+</div>
+<h4 class="font-headline-md text-headline-md text-stone-900 text-xl">Elena Thorne</h4>
+<p class="font-label-sm text-label-sm text-stone-500 uppercase tracking-widest">Chief Strategy Officer</p>
+</div>
+<!-- Leader 3 -->
+<div class="group">
+<div class="aspect-[3/4] bg-stone-100 mb-6 overflow-hidden relative">
+<img alt="Executive portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Professional man in business attire sitting in a bright glass-walled meeting room, looking thoughtfully ahead" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfa0oNln3ep0dEp4caNlv0MnoX3VmpxiiF0VpI6CwZRK_F3gLmChrMW0KyE364AQXYwpUpttzwEZjVFtOmf2DyFX2CK4mCwhYTsDwGejYZLu2aGJvH4kIeMvWHNnPxfEoKzlDlMNAql9gV5YoedJjskE5DR6Ad-qjEj_3rABI_2R_ONgddBSfhwT6bk88YQV1tZ2yimlqPl29dHBzklW_9gcdyXvKI_7MFd3LmutnJdzCQsvRja1adhMrnqc-DQoUnhUsTZ2JfDfI"/>
+</div>
+<h4 class="font-headline-md text-headline-md text-stone-900 text-xl">Marcus Sterling</h4>
+<p class="font-label-sm text-label-sm text-stone-500 uppercase tracking-widest">Head of AI Architecture</p>
+</div>
+<!-- Leader 4 -->
+<div class="group">
+<div class="aspect-[3/4] bg-stone-100 mb-6 overflow-hidden relative">
+<img alt="Executive portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Senior female executive with glasses smiling warmly in an upscale bright office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi3BH6dEhv3EjSLcrskBWdXoDh_0MNfPsThNxVxMsDAj7JD3kk4rMdfJL5q8HaLGEv8OcohIvDSrnNWqrSeJXx-3eywvB4k0AbhduDb65wKFUuGQzP-S8DhqZhyxWqzlssF3S0y9S0Bqd59o4-Kt0By04mjr7KFEEBA3XBYD5BLt-Da_gmtiA2QpC6KLv3iNEXsKY48D6bOFzNuOTSzgut0vZk5qGmj1ePj9CfnnwkHOyNlHQ0RJHTe9wXA0eK5xJYSyG-5M8CDfM"/>
+</div>
+<h4 class="font-headline-md text-headline-md text-stone-900 text-xl">Sienna Hart</h4>
+<p class="font-label-sm text-label-sm text-stone-500 uppercase tracking-widest">Ethics &amp; Governance Lead</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-[120px] bg-primary-container/5">
+<div class="max-w-[800px] mx-auto px-gutter text-center">
+<h2 class="font-display-xl text-headline-lg text-stone-900 mb-6">Initiate Your Transformation.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">We operate on a limited availability basis to maintain our service standards. Enquire to begin a private consultation regarding your strategic objectives.</p>
+<button class="bg-stone-900 text-white px-12 py-5 font-label-sm text-label-sm uppercase tracking-widest hover:bg-stone-800 transition-all duration-300">Request a Private Briefing</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 bg-stone-50 border-t border-stone-200">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-lg font-serif uppercase tracking-widest text-stone-900">Nexus AI Horizon</div>
+<nav class="flex gap-8">
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#C5A059] transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#C5A059] transition-colors duration-300" href="#">Terms of Service</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#C5A059] transition-colors duration-300" href="#">Executive Briefing</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#C5A059] transition-colors duration-300" href="#">Careers</a>
+</nav>
+<p class="font-serif text-sm tracking-wide text-stone-600">© 2024 Nexus AI Horizon. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

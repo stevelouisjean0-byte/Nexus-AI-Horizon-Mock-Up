@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#261900",
+                        "background": "#f9f9f9",
+                        "on-primary-container": "#4e3700",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "on-surface-variant": "#4e4639",
+                        "primary": "#775a19",
+                        "secondary-fixed-dim": "#c9c6c2",
+                        "surface-container-low": "#f3f3f4",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "surface": "#f9f9f9",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#775a19",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-container": "#c5a059",
+                        "on-tertiary-container": "#3a3b3b",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#a5a5a5",
+                        "on-surface": "#1a1c1c",
+                        "error": "#ba1a1a",
+                        "surface-container": "#eeeeee",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "tertiary": "#5e5e5e",
+                        "on-secondary-fixed-variant": "#474743",
+                        "primary-fixed-dim": "#e9c176",
+                        "outline-variant": "#d1c5b4",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "primary-fixed": "#ffdea5",
+                        "inverse-primary": "#e9c176",
+                        "inverse-surface": "#2f3131",
+                        "secondary-container": "#e5e2dd",
+                        "outline": "#7f7667",
+                        "surface-dim": "#dadada",
+                        "tertiary-fixed": "#e3e2e2",
+                        "surface-variant": "#e2e2e2",
+                        "on-secondary-container": "#656461",
+                        "secondary-fixed": "#e5e2dd",
+                        "secondary": "#5f5e5b",
+                        "surface-container-high": "#e8e8e8",
+                        "on-background": "#1a1c1c",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-secondary-fixed": "#1c1c19",
+                        "inverse-on-surface": "#f0f1f1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Noto Serif"],
+                        "body-md": ["Manrope"],
+                        "headline-md": ["Noto Serif"],
+                        "label-sm": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .ambient-shadow {
+            box-shadow: 0 20px 40px -10px rgba(197, 160, 89, 0.05);
+        }
+        .shimmer-gold {
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(197, 160, 89, 0.1) 50%, rgba(255,255,255,0) 100%);
+            background-size: 200% 100%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased">
+<!-- TopNavBar Implementation -->
+<nav class="bg-white/80 dark:bg-stone-950/80 backdrop-blur-md border-b border-stone-100 dark:border-stone-800 shadow-sm shadow-stone-200/20 docked full-width top-0 z-50 sticky">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+<span class="text-xl font-serif font-bold tracking-widest text-stone-900 dark:text-stone-50 uppercase">Nexus AI Horizon</span>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-stone-500 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-200 transition-colors duration-300 font-serif tracking-tight" href="#">Expertise</a>
+<a class="text-[#C5A059] border-b border-[#C5A059] pb-1 font-serif tracking-tight" href="#">Case Studies</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-200 transition-colors duration-300 font-serif tracking-tight" href="#">Methodology</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-200 transition-colors duration-300 font-serif tracking-tight" href="#">Insights</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-2 font-serif tracking-tight hover:opacity-80 transition-opacity duration-300">Inquire</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-24 overflow-hidden">
+<div class="max-w-screen-xl mx-auto px-8 relative z-10">
+<div class="grid lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-7">
+<span class="font-label-sm text-label-sm text-primary-container mb-6 block tracking-[0.2em] uppercase">Finance • Manhattan Wealth Management</span>
+<h1 class="font-display-xl text-display-xl text-on-surface mb-8 leading-tight">Precision Synthesis: The Future of Portfolio Intelligence.</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-xl mb-12">How we transformed legacy data fragmentation into a real-time predictive ecosystem for one of New York's premier wealth management firms.</p>
+<div class="flex gap-16 border-t border-outline-variant pt-10">
+<div>
+<div class="font-display-xl text-headline-lg text-primary mb-1">300%</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-secondary">Client Facing Time</div>
+</div>
+<div>
+<div class="font-display-xl text-headline-lg text-primary mb-1">&lt; 5m</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-secondary">Synthesis Speed</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] bg-white p-4 ambient-shadow border border-outline-variant">
+<img alt="Upscale modern office interior in Manhattan with floor-to-ceiling windows and warm golden sunlight reflecting on marble surfaces" class="w-full h-full object-cover" data-alt="Upscale modern office interior in Manhattan with floor-to-ceiling windows and warm golden sunlight reflecting on marble surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaLZcMULQrXuUrRKQ6CPjTp7lbDGOIXAW1spc7ZA-i0Sa_gWDmd_qUqzbf2htHNHEtI5zIZxEsvyRVaOb_o1tVewRiroEqNbxNAOjExZZsW7x99TOrL0WSL3Hl657evam_-ciMWrwB6A4JqgHCEwvpU5db1ucLtIM-8CYvHqstoIX53ddgJOTabBZrm9vQZ1rXSKk4TBI5-fan9i_R4IXf1DShaM8KoQjnDcLlX1iiymjjGNOxBqMYqg68B8DBxS3VbTW_tto2ZMY"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface-container p-8 ambient-shadow border border-white max-w-xs hidden md:block">
+<p class="font-headline-md text-body-md italic text-on-surface">"The shift from manual retrieval to instant insight has redefined our competitive advantage."</p>
+<p class="mt-4 font-label-sm text-label-sm uppercase tracking-widest text-primary-container">— MD, Portfolio Strategy</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Challenge Section -->
+<section class="py-32 bg-surface-container-lowest">
+<div class="max-w-screen-xl mx-auto px-8">
+<div class="flex flex-col md:flex-row gap-24 items-start">
+<div class="md:w-1/3 sticky top-32">
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight">The Structural Challenge</h2>
+<div class="h-1 w-20 bg-primary-container mt-6"></div>
+</div>
+<div class="md:w-2/3">
+<p class="font-body-lg text-body-lg text-secondary mb-12 leading-relaxed">Manhattan Wealth Management managed over $12B in assets, yet their operational backbone was anchored in legacy systems. Analysts spent 40% of their billable hours manually stitching together data from disjointed databases, resulting in critical "time-to-insight" delays that hampered portfolio agility.</p>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="p-10 border border-outline-variant bg-white ambient-shadow">
+<span class="material-symbols-outlined text-primary mb-6" style="font-size: 32px;">history</span>
+<h3 class="font-headline-md text-body-lg font-bold mb-4">Legacy Friction</h3>
+<p class="text-secondary">Disparate databases required manual reconciliation, leading to high error margins and operational fatigue.</p>
+</div>
+<div class="p-10 border border-outline-variant bg-white ambient-shadow">
+<span class="material-symbols-outlined text-primary mb-6" style="font-size: 32px;">hourglass_empty</span>
+<h3 class="font-headline-md text-body-lg font-bold mb-4">Lost Opportunity</h3>
+<p class="text-secondary">40% of analyst time was consumed by data logistics rather than strategic advisory or client acquisition.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Solution Section: Bento Grid -->
+<section class="py-32">
+<div class="max-w-screen-xl mx-auto px-8">
+<div class="text-center mb-20">
+<span class="font-label-sm text-label-sm text-primary mb-4 block uppercase tracking-widest">The Transformation</span>
+<h2 class="font-display-xl text-headline-lg">Generative AI &amp; Real-time Dashboards</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 auto-rows-[300px]">
+<!-- Main Solution Card -->
+<div class="md:col-span-8 md:row-span-2 bg-white border border-outline-variant overflow-hidden relative group ambient-shadow p-12">
+<div class="relative z-10">
+<h3 class="font-headline-lg text-headline-md mb-6">Real-Time Synthesis Engine</h3>
+<p class="font-body-lg text-body-lg text-secondary max-w-lg mb-8">A custom-built neural layer that interfaces with legacy SQL and mainframe environments, translating raw data into executive-ready narratives instantly.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 text-on-surface">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Automated Multi-Source Reconciliation</span>
+</li>
+<li class="flex items-center gap-4 text-on-surface">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Natural Language Query Interface</span>
+</li>
+<li class="flex items-center gap-4 text-on-surface">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Predictive Portfolio Stress Testing</span>
+</li>
+</ul>
+</div>
+<div class="absolute bottom-0 right-0 w-1/2 h-2/3 opacity-10 group-hover:opacity-20 transition-opacity duration-700">
+<img alt="Close-up of a high-end digital interface showing financial growth charts and golden data nodes" class="w-full h-full object-cover object-left-top" data-alt="Close-up of a high-end digital interface showing financial growth charts and golden data nodes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMFJjbDJl6G5u00yw1Eb5yHp96hZHb87lpa0xiaKlOi54N07Ujhdm7Nr4x7bAgfu6KvtSehjNxJnBTaAy8eGVvSgVUK4Ps8-_XtniypOiFuy0RgOr10KB5k8EIK-awN8wJl8JKaK_yj63Wt1wsllhgVOeM5pD6YHQlkUpjdUgCFBx7rkwWajj-UA5SqwNjutkEhj7x3GeHbEJ4l5Df-hnF3erwHTU_9BMVT1Bl04RmImPnJ-AApem_gdg6F-2RtEwddl8fVXME7ww"/>
+</div>
+</div>
+<!-- Secondary Metric Card -->
+<div class="md:col-span-4 bg-primary text-on-primary p-10 flex flex-col justify-between overflow-hidden relative">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl mb-4">insights</span>
+<h3 class="font-headline-md text-body-lg font-bold">Predictive Modeling</h3>
+</div>
+<p class="text-on-primary/80 relative z-10">Forecasting market shifts using proprietary LLM structures trained on 20 years of historical firm data.</p>
+<div class="absolute inset-0 bg-white/5 shimmer-gold"></div>
+</div>
+<!-- Tertiary Detail Card -->
+<div class="md:col-span-4 bg-white border border-outline-variant p-10 flex flex-col justify-between ambient-shadow">
+<h3 class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container">User Experience</h3>
+<p class="font-body-md text-secondary">A luminous, editorial dashboard design that prioritizes cognitive clarity for high-stakes decision making.</p>
+<span class="material-symbols-outlined text-primary-container self-end">north_east</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Results Section -->
+<section class="py-32 bg-on-primary-fixed text-white overflow-hidden relative">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-20">
+<img alt="Abstract geometric architecture of a glass skyscraper at dusk reflecting soft city lights" class="w-full h-full object-cover" data-alt="Abstract geometric architecture of a glass skyscraper at dusk reflecting soft city lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnNXFUcP5jQl0rQufWHreIkY5IOIoGO8MvoqLnL8kxV7-WqMUuC6AwNKVwYUYPq2RBqwXHtPwC2BOa7EmI7jiG_cqZYp5l1k_jcsQ-iyN1rCRCZJq9eQ_uclj0jcDeULN5MNIWdIuAkbnemWbeDdi43IPlMUc8tTE4mhHAOqlFTN0XHCagftIRsSuOq46JseZLvMFdAIkdWcUk8yhLwLQAiUaXaJyze32ahOZ8t0azAzSDFMd_y_VUBg8Gct69HbGqDa7xdqB3OCA"/>
+</div>
+<div class="max-w-screen-xl mx-auto px-8 relative z-10">
+<div class="max-w-2xl">
+<h2 class="font-display-xl text-display-xl mb-16">The Yield.</h2>
+<div class="space-y-16">
+<div class="flex gap-10 items-start">
+<div class="text-primary-container font-display-xl text-6xl leading-none">01</div>
+<div>
+<h3 class="font-headline-md text-headline-md mb-4 text-white">40% to &lt;1% Time Loss</h3>
+<p class="text-white/60 font-body-lg">Data synthesis that previously took 16 hours per week now occurs in under five minutes of automated background processing.</p>
+</div>
+</div>
+<div class="flex gap-10 items-start">
+<div class="text-primary-container font-display-xl text-6xl leading-none">02</div>
+<div>
+<h3 class="font-headline-md text-headline-md mb-4 text-white">300% Engagement Increase</h3>
+<p class="text-white/60 font-body-lg">Advisors have tripled their face-to-face client time, leading to a record-breaking quarter for new capital intake.</p>
+</div>
+</div>
+<div class="flex gap-10 items-start">
+<div class="text-primary-container font-display-xl text-6xl leading-none">03</div>
+<div>
+<h3 class="font-headline-md text-headline-md mb-4 text-white">Institutional Agility</h3>
+<p class="text-white/60 font-body-lg">Real-time dashboards allow for portfolio pivots within minutes of market volatility events.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final Call to Action -->
+<section class="py-32 text-center">
+<div class="max-w-3xl mx-auto px-8">
+<h2 class="font-headline-lg text-display-xl mb-8">Modernize your legacy.</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-12">Nexus AI Horizon specializes in bespoke intelligence layers for the most demanding financial institutions.</p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<button class="bg-primary text-on-primary px-12 py-4 font-serif tracking-tight text-lg hover:opacity-90 transition-all duration-300">Start Consultation</button>
+<button class="border border-outline text-on-surface px-12 py-4 font-serif tracking-tight text-lg hover:bg-surface-container transition-all duration-300">View All Methodology</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Implementation -->
+<footer class="bg-stone-50 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 full-width py-20 mt-32">
+<div class="flex flex-col items-center gap-8 px-12 max-w-screen-xl mx-auto text-center">
+<span class="text-lg font-serif italic text-stone-800 dark:text-stone-200">Nexus AI Horizon</span>
+<div class="flex flex-wrap justify-center gap-12">
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#C5A059] transition-colors font-serif text-sm" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#C5A059] transition-colors font-serif text-sm" href="#">Terms of Engagement</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#C5A059] transition-colors font-serif text-sm" href="#">Global Offices</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#C5A059] transition-colors font-serif text-sm" href="#">Contact</a>
+</div>
+<div class="max-w-2xl border-t border-stone-200 dark:border-stone-800 pt-8 w-full">
+<p class="font-serif text-sm text-stone-400">© 2024 Nexus AI Horizon. All rights reserved. Proprietary and Confidential.</p>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nexus AI Horizon — AI Strategy & Advisory for NYC Leaders</title>
+<meta name="description" content="Helping NYC business leaders integrate AI and streamline operations for scalable growth and executive clarity."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "secondary-container": "#e5e2dd",
+          "surface-dim": "#dadada",
+          "outline": "#7f7667",
+          "tertiary-fixed": "#e3e2e2",
+          "surface-variant": "#e2e2e2",
+          "on-secondary-container": "#656461",
+          "secondary": "#5f5e5b",
+          "secondary-fixed": "#e5e2dd",
+          "on-background": "#1a1c1c",
+          "surface-container-high": "#e8e8e8",
+          "on-secondary-fixed": "#1c1c19",
+          "on-tertiary-fixed": "#1b1c1c",
+          "inverse-on-surface": "#f0f1f1",
+          "on-primary-fixed-variant": "#5d4201",
+          "on-secondary": "#ffffff",
+          "on-secondary-fixed-variant": "#474743",
+          "tertiary": "#5e5e5e",
+          "primary-fixed-dim": "#e9c176",
+          "outline-variant": "#d1c5b4",
+          "tertiary-fixed-dim": "#c7c6c6",
+          "primary-fixed": "#ffdea5",
+          "inverse-primary": "#e9c176",
+          "inverse-surface": "#2f3131",
+          "primary-container": "#c5a059",
+          "on-error": "#ffffff",
+          "error-container": "#ffdad6",
+          "on-tertiary-container": "#3a3b3b",
+          "tertiary-container": "#a5a5a5",
+          "on-surface": "#1a1c1c",
+          "error": "#ba1a1a",
+          "surface-container": "#eeeeee",
+          "on-primary-container": "#4e3700",
+          "on-primary-fixed": "#261900",
+          "background": "#f9f9f9",
+          "on-primary": "#ffffff",
+          "primary": "#775a19",
+          "surface-bright": "#f9f9f9",
+          "on-surface-variant": "#4e4639",
+          "secondary-fixed-dim": "#c9c6c2",
+          "surface-container-highest": "#e2e2e2",
+          "surface-container-low": "#f3f3f4",
+          "on-tertiary-fixed-variant": "#464747",
+          "surface": "#f9f9f9",
+          "on-tertiary": "#ffffff",
+          "on-error-container": "#93000a",
+          "surface-tint": "#775a19",
+          "surface-container-lowest": "#ffffff"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "unit": "8px",
+          "section-padding": "120px",
+          "container-max": "1280px",
+          "margin-mobile": "20px",
+          "gutter": "32px"
+        },
+        "fontFamily": {
+          "headline-lg": ["Noto Serif"],
+          "body-md": ["Manrope"],
+          "display-xl": ["Noto Serif"],
+          "body-lg": ["Manrope"],
+          "label-sm": ["Manrope"],
+          "headline-md": ["Noto Serif"]
+        },
+        "fontSize": {
+          "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+          "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+          "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+          "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+          "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+          "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}]
+        }
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+  }
+  .ambient-shadow {
+    box-shadow: 0 20px 40px rgba(197, 160, 89, 0.05)
+  }
+  .grain-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCktzbW134TfSRp1tFW2CnSZnVsCJTtBhA6xwnYzZZEyliyQSqh2c_zrD-LoSwXrV61mXUVAstEjM2JMvBknmNWKyjTmsv5_4TQfTu9K8mOeBV4p7viW47dBbwtFKy1Io8O0Slw9bO_9LbSGlwhzDTkpw3w79vNAc2hvQtzes0z_V0h10jSN_NaZkrt-wRjT2IO70QmGyxj1jDfqV7mF8f8XaqcpMd888lXKUsQFqScM5l_qbw6YZ3YGeAwAjU0p2YM6qR4z-EfSqo);
+    opacity: 0.03;
+    pointer-events: none
+  }
+  #mobile-menu {
+    display: none;
+  }
+  #mobile-menu.open {
+    display: block;
+  }
+</style>
+</head>
+<body class="bg-background font-body-md text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed-variant">
+
+<!-- TopNavBar -->
+<nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-stone-100 shadow-[0_20px_40px_rgba(197,160,89,0.03)]">
+  <div class="flex justify-between items-center w-full px-8 py-6 max-w-7xl mx-auto">
+    <a class="text-xl font-bold tracking-tighter text-stone-900 font-headline-lg" href="index.html">Nexus AI Horizon</a>
+    <div class="hidden md:flex items-center gap-10 font-noto-serif tracking-tight">
+      <a class="text-stone-500 font-medium hover:text-[#C5A059] transition-colors duration-300" href="what_we_do_nexus_ai_horizon/code.html">Expertise</a>
+      <a class="text-stone-900 border-b border-[#C5A059] pb-1 hover:text-[#C5A059] transition-colors duration-300" href="what_we_do_nexus_ai_horizon/code.html">Solutions</a>
+      <a class="text-stone-500 font-medium hover:text-[#C5A059] transition-colors duration-300" href="our_approach_nexus_ai_horizon_1/code.html">Philosophy</a>
+      <a class="text-stone-500 font-medium hover:text-[#C5A059] transition-colors duration-300" href="nexus_ai_horizon_pricing_enhanced_imagery/code.html">Pricing</a>
+    </div>
+    <div class="flex items-center gap-6">
+      <a href="schedule_a_private_consultation_nexus_ai_horizon_1/code.html" class="hidden md:block px-6 py-2 bg-primary-container text-on-primary-container font-medium hover:bg-primary hover:text-white transition-all duration-300 rounded-sm">Inquire</a>
+      <button id="mobile-menu-btn" class="md:hidden flex items-center" aria-label="Open menu">
+        <span class="material-symbols-outlined text-stone-900">menu</span>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="md:hidden border-t border-stone-100 bg-white">
+    <div class="flex flex-col px-8 py-6 gap-6">
+      <a class="text-stone-700 font-medium hover:text-[#C5A059] transition-colors" href="what_we_do_nexus_ai_horizon/code.html">Expertise &amp; Solutions</a>
+      <a class="text-stone-700 font-medium hover:text-[#C5A059] transition-colors" href="our_approach_nexus_ai_horizon_1/code.html">Philosophy</a>
+      <a class="text-stone-700 font-medium hover:text-[#C5A059] transition-colors" href="nexus_ai_horizon_pricing_enhanced_imagery/code.html">Pricing</a>
+      <a class="text-stone-700 font-medium hover:text-[#C5A059] transition-colors" href="about_nexus_ai_horizon_updated_story/code.html">About</a>
+      <a href="schedule_a_private_consultation_nexus_ai_horizon_1/code.html" class="px-6 py-3 bg-primary-container text-on-primary-container font-medium text-center hover:bg-primary hover:text-white transition-all duration-300">Inquire</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <!-- Section 1: Hero -->
+  <section class="relative min-h-[921px] flex items-center overflow-hidden pt-20">
+    <div class="absolute inset-0 z-0">
+      <img alt="Panoramic daytime view of the Manhattan skyline with soft golden sunlight reflecting off glass skyscrapers" class="w-full h-full object-cover grayscale-[20%] brightness-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5r4Md5oshFqMVwo3vDo1HSp-a14ExfhATuKCEnb9I62GGl1xiNkuyTJikig37ilDBNCOGsIRUQDLBLwQ-o5-NbMx-ycAQkVSts1RGjbfqp-Va8WsOBSUSoq1qqtqq8xDxOIOBMG0_7WlaJnqpr7j5v5sfu2NgaUMO-3kX9xqKw3INvGexKmCr_tN2nBmMQ37GGYyMCePawakQLIsrGFW1qVbVA_9HgQ3CA5chzE4RFEepTAHdpRsCHIgsPjG6xWVmjKQJM_wnMTQ"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+      <div class="max-w-2xl">
+        <span class="font-label-sm text-primary tracking-[0.2em] mb-6 block">ESTABLISHED IN NEW YORK</span>
+        <h1 class="font-display-xl text-on-background mb-8 leading-tight">Where Strategy Meets <span class="italic text-primary">Intelligent Automation</span>.</h1>
+        <p class="font-body-lg text-on-surface-variant mb-12 max-w-xl">Helping NYC business leaders integrate AI and streamline operations for scalable growth and executive clarity.</p>
+        <div class="flex flex-wrap gap-6">
+          <a href="schedule_a_private_consultation_nexus_ai_horizon_1/code.html" class="px-8 py-4 bg-primary text-white font-semibold hover:shadow-xl hover:-translate-y-1 transition-all duration-300 inline-block">Schedule a Private Consultation</a>
+          <a href="what_we_do_nexus_ai_horizon/code.html" class="px-8 py-4 border border-outline-variant text-on-surface font-semibold hover:bg-white transition-all duration-300 inline-block">Explore Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Who We Serve -->
+  <section class="py-section-padding bg-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-8">
+      <div class="grid md:grid-cols-2 gap-24 items-center">
+        <div class="relative">
+          <div class="aspect-[4/5] bg-stone-100 overflow-hidden rounded-sm">
+            <img alt="A sophisticated entrepreneur in a modern, sun-drenched Manhattan office" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOzxqLDpZcY5b8Z0-ejujU8V9dtOVtaiF2IdmlQzbnbmIbGnRP1WdpFh2KXDhuNu8Ehi2YSGlMP4cR_47Uw649GZR8UgXpLSbNwfYn1__ViqWNoJNLwkWIjuMiTD7rgp7voC-097bgstFs9hffKFj-MeUKmLqNNfVBjsVgvhhnbCy6sh1bXTUyuqngM0SD6rF2RiMly1Q54Jy2S9cyQKiwl4ff-Khzx7jRA674uCDS12gWfUao54L7u0wDRYhI7YeaJ6pXriPX8sc"/>
+          </div>
+          <div class="absolute -bottom-8 -right-8 p-12 bg-primary-container text-on-primary-container max-w-xs shadow-2xl">
+            <h3 class="font-headline-md mb-4 leading-none">01</h3>
+            <p class="font-body-md opacity-90">Tailored for those whose time is their most valuable asset.</p>
+          </div>
+        </div>
+        <div>
+          <h2 class="font-headline-lg text-on-background mb-8">For Leaders Who Outpace Their Operations.</h2>
+          <p class="font-body-lg text-on-surface-variant mb-10">We serve high-revenue entrepreneurs and New York's premier service firms who are facing the friction of rapid scale. Inefficient legacy processes and AI ambiguity shouldn't be your ceiling.</p>
+          <ul class="space-y-8">
+            <li class="flex gap-4">
+              <span class="material-symbols-outlined text-primary">check_circle</span>
+              <div>
+                <h4 class="font-bold text-on-surface">The Clarity Gap</h4>
+                <p class="text-on-surface-variant">Translating complex AI capabilities into tangible business outcomes.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <span class="material-symbols-outlined text-primary">check_circle</span>
+              <div>
+                <h4 class="font-bold text-on-surface">Operational Friction</h4>
+                <p class="text-on-surface-variant">Eliminating the bottlenecks that prevent high-growth service models from scaling.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Services -->
+  <section class="py-section-padding bg-background relative overflow-hidden">
+    <div class="grain-overlay absolute inset-0"></div>
+    <div class="max-w-7xl mx-auto px-8 relative z-10">
+      <div class="text-center mb-24">
+        <span class="font-label-sm text-primary tracking-[0.2em] mb-4 block">OUR CORE PILLARS</span>
+        <h2 class="font-headline-lg text-on-background">Defining the Future of Work</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white p-10 ambient-shadow group hover:-translate-y-2 transition-all duration-500">
+          <div class="aspect-video mb-8 overflow-hidden rounded-sm"><img alt="Elegant strategy workspace" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCudK53z9PB2pCm30rvuxmrhBeFUThu1qkZeoTHz8niMkTDnPZsgqVHaO3f8iMSTrga4T8etvRUshpCyUlWP4OOQa5uwQrg7B676JCymPwpySCjKuofhKtb0qfPmceIdHAKPkfmg4Aoqh_dZvBAaBu7znm2nZm8-Zy1JPvPsVvnh6YL-OxjT-sNfi70PbR3HpJ0UjVtZurjEaM3_4RK52rh-vDf8xIxNsi99jJYRQ2QyGQ86w4xBdgSc_e1A-isQhw1HumipSunml4"/></div>
+          <h3 class="font-headline-md text-xl mb-4">AI Strategy &amp; Integration</h3>
+          <p class="text-on-surface-variant mb-8">A bespoke roadmap to embed intelligence into your unique corporate ecosystem.</p>
+          <a class="font-label-sm text-primary flex items-center gap-2 group-hover:gap-4 transition-all" href="ai_strategy_integration_service_page/code.html">VIEW DISCIPLINE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+        </div>
+        <div class="bg-white p-10 ambient-shadow group hover:-translate-y-2 transition-all duration-500">
+          <div class="aspect-video mb-8 overflow-hidden rounded-sm"><img alt="Minimalist collaboration space" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJeuSJnKelKgfCEa8cOOsbv4zpF_826i1g799u9AdVl64ktLuAhwuHz7HNfe2miFhQ_Z5tNBiJq91CaADNT1hKagdNZXpqtlf88GMRiG6HTdyY9wut1XJ2lvw3un3Cyx0YD2kR2omCOIBzZfPDRsRSx5D3HumWTbXTugc_PNW1LYgKX15t6FjWx3iGFivw75e_k7pEWeKq9ZknVyt19z-RzNbMZeLi_f_JyIKuLATWhrpcPSa8WO4KlWTa1_ENmuGxqZcUjtEslHA"/></div>
+          <h3 class="font-headline-md text-xl mb-4">Business Process Optimization</h3>
+          <p class="text-on-surface-variant mb-8">Refining legacy workflows to ensure your human capital is focused on high-value impact.</p>
+          <a class="font-label-sm text-primary flex items-center gap-2 group-hover:gap-4 transition-all" href="what_we_do_nexus_ai_horizon/code.html">VIEW DISCIPLINE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+        </div>
+        <div class="bg-white p-10 ambient-shadow group hover:-translate-y-2 transition-all duration-500">
+          <div class="aspect-video mb-8 overflow-hidden rounded-sm"><img alt="Modern luxury technology detail" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6xWKKfcOpqWU08dOJOeeLkXfNFqKqG-gqs6sFsousR-WI4ej3Egatgr85MuuCz0kH6r1Goe0UjvB2aTaQT-ZL_NiAuDtdj8mgeyWhjm3LSX1O0Sk9IsxVhIR-FhaTdoZVuEPdZ-SFVqXPO97-ioEXzJpG3XRE0kAlPOHqQRocPbY4aXKwdmDgpG_60ZmzkiBVz5AlYnX3WgCYppoveNHWPKVP-EJzrxssqA3sXVv07ivMuMClh17eMW3nnKaADnP-DMEfqsnegDo"/></div>
+          <h3 class="font-headline-md text-xl mb-4">Intelligent Automation</h3>
+          <p class="text-on-surface-variant mb-8">Deploying autonomous systems that manage the mundane, 24 hours a day, 7 days a week.</p>
+          <a class="font-label-sm text-primary flex items-center gap-2 group-hover:gap-4 transition-all" href="ai_implementation_support/code.html">VIEW DISCIPLINE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+        </div>
+        <div class="bg-white p-10 ambient-shadow group hover:-translate-y-2 transition-all duration-500">
+          <div class="aspect-video mb-8 overflow-hidden rounded-sm"><img alt="Executive boardroom with a view" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV5Y3ORix_Y33FkLxPczadkvZSrhwcIAsPpiGu2jViCzDApaGgdMAbB6H3tpH3m0HnX_6L6XRlGUt07UiGQPEpbU_x_TXmJ3d0zu9StgjxPBSdvGtdup2px8HvbvsrYv2GVAua59V5WdiCHLVbXj5_TxGsD0kWpl80oSfVJXR3v6xVgPMuroVr0rkDdoqxtQnwycziNsEGMQhng-zKc2l16xyMSH3ci0AeVvMYxCt-55jAmvdb1kF1ETtuc6DGnyIOeMKi1Swn9b_Bz2eU"/></div>
+          <h3 class="font-headline-md text-xl mb-4">Executive Advisory</h3>
+          <p class="text-on-surface-variant mb-8">Private counsel for CEOs navigating the rapidly shifting landscape of AI governance.</p>
+          <a class="font-label-sm text-primary flex items-center gap-2 group-hover:gap-4 transition-all" href="schedule_a_private_consultation_nexus_ai_horizon_1/code.html">VIEW DISCIPLINE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Visual Statement -->
+  <section class="h-[716px] relative flex items-center justify-center overflow-hidden">
+    <img alt="High-end minimalist office architecture with tall glass windows overlooking Central Park" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4LdRpeshqoaLbL6JC6cY--e-iBoucpIgikPdbWuKItP7M0xZfUHxXd132-RjICIna_5RLrlwYakQ-2lcKb6ecyY9eh-pblH5Ioi90UkxmM9x5_kAWkrftNSr8mOHEgxg9LnrWIfuIKeJgM4_r3XAxR8VN7SDf0H1Uo5VcqDL20Lryaw99H4abTHRdgfcrNPXKKT277rVzRToiBXjplFBoMPRytfGfN7-jNl9BCK1dn6-cI4QpnloGasqTpgWr6o1C4gS2kft0ymY"/>
+    <div class="absolute inset-0 bg-stone-900/30 backdrop-blur-[2px]"></div>
+    <div class="relative z-10 text-center text-white">
+      <h2 class="font-display-xl italic mb-6">Clarity. Automation. Scalable Growth.</h2>
+      <div class="h-px w-24 bg-primary mx-auto mb-6"></div>
+      <p class="font-label-sm tracking-[0.4em] uppercase">The Nexus Standard</p>
+    </div>
+  </section>
+
+  <!-- Section 5: Testimonials -->
+  <section class="py-section-padding bg-surface-container-low">
+    <div class="max-w-7xl mx-auto px-8">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+        <div class="max-w-xl">
+          <h2 class="font-headline-lg text-on-background mb-4">Voices of Modern Industry.</h2>
+          <p class="text-on-surface-variant">We partner with organizations that demand excellence and deliver it in return.</p>
+        </div>
+        <div class="flex gap-4 mb-2">
+          <button id="prev-testimonial" class="p-4 border border-outline-variant rounded-full hover:bg-white transition-all" aria-label="Previous testimonial">
+            <span class="material-symbols-outlined">chevron_left</span>
+          </button>
+          <button id="next-testimonial" class="p-4 border border-outline-variant rounded-full hover:bg-white transition-all" aria-label="Next testimonial">
+            <span class="material-symbols-outlined">chevron_right</span>
+          </button>
+        </div>
+      </div>
+      <div id="testimonials-track" class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-12 ambient-shadow border-t-2 border-primary testimonial-card">
+          <p class="font-headline-md italic text-lg text-on-surface mb-10">"Nexus AI didn't just give us tools; they gave us a new operational lens. Our overhead decreased by 22% while our output quality reached new heights."</p>
+          <div>
+            <p class="font-bold text-on-background">Julian Thorne</p>
+            <p class="font-label-sm text-stone-400">Managing Partner, <a href="case_study_thorne_co/code.html" class="hover:text-primary transition-colors">Thorne &amp; Co.</a></p>
+          </div>
+        </div>
+        <div class="bg-white p-12 ambient-shadow testimonial-card">
+          <p class="font-headline-md italic text-lg text-on-surface mb-10">"Their advisory on AI governance saved us months of trial and error. Nexus understands the intersection of technology and executive responsibility."</p>
+          <div>
+            <p class="font-bold text-on-background">Elena Rodriguez</p>
+            <p class="font-label-sm text-stone-400">CEO, <a href="case_study_aurelian_logistics_1/code.html" class="hover:text-primary transition-colors">Apex Logistics Group</a></p>
+          </div>
+        </div>
+        <div class="bg-white p-12 ambient-shadow testimonial-card">
+          <p class="font-headline-md italic text-lg text-on-surface mb-10">"The level of professionalism is unmatched. In a sea of AI hype, Nexus AI Horizon stands out as the voice of reasoned, strategic automation."</p>
+          <div>
+            <p class="font-bold text-on-background">Marcus Chen</p>
+            <p class="font-label-sm text-stone-400">Founder, <a href="case_study_manhattan_wealth_management_1/code.html" class="hover:text-primary transition-colors">Chen Capital Partners</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Final CTA -->
+  <section class="py-section-padding bg-on-background relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-primary/10 -skew-x-12 translate-x-1/2"></div>
+    <div class="max-w-7xl mx-auto px-8 relative z-10">
+      <div class="max-w-3xl">
+        <h2 class="font-display-xl text-white mb-8">Work With a Partner Who Understands What's Next.</h2>
+        <p class="font-body-lg text-stone-400 mb-12">The competitive landscape of NYC doesn't wait for late adopters. Secure your position at the forefront of the intelligent era.</p>
+        <a href="schedule_a_private_consultation_nexus_ai_horizon_1/code.html" class="inline-block px-10 py-5 bg-primary-container text-on-primary-container font-bold hover:bg-white transition-all duration-300">Start the Conversation</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-stone-50 border-t border-stone-200">
+  <div class="max-w-7xl mx-auto px-12 py-24 flex flex-col md:flex-row justify-between items-center gap-8">
+    <div class="flex flex-col gap-4 items-center md:items-start">
+      <a href="index.html" class="text-lg font-semibold text-stone-900 font-headline-lg">Nexus AI Horizon</a>
+      <p class="font-headline-md text-sm uppercase tracking-widest text-stone-400">Excellence Defined.</p>
+    </div>
+    <div class="flex gap-10 font-headline-md text-sm uppercase tracking-widest">
+      <a class="text-stone-400 hover:text-[#C5A059] transition-all" href="about_nexus_ai_horizon_updated_story/code.html">About</a>
+      <a class="text-stone-400 hover:text-[#C5A059] transition-all" href="nexus_ai_horizon_pricing_enhanced_imagery/code.html">Pricing</a>
+      <a class="text-stone-400 hover:text-[#C5A059] transition-all" href="case_study_thorne_co/code.html">Case Studies</a>
+      <a class="text-stone-400 hover:text-[#C5A059] transition-all" href="schedule_a_private_consultation_nexus_ai_horizon_1/code.html">Contact</a>
+    </div>
+    <p class="font-headline-md text-sm uppercase tracking-widest text-stone-400">© 2025 Nexus AI Horizon. Excellence Defined.</p>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+    const icon = menuBtn.querySelector('.material-symbols-outlined');
+    icon.textContent = mobileMenu.classList.contains('open') ? 'close' : 'menu';
+  });
+
+  // Testimonial carousel (mobile — shows one at a time on small screens)
+  const testimonials = document.querySelectorAll('.testimonial-card');
+  let current = 0;
+
+  function updateCarousel() {
+    if (window.innerWidth >= 768) return; // desktop shows all 3
+    testimonials.forEach((t, i) => {
+      t.style.display = i === current ? 'block' : 'none';
+    });
+  }
+
+  document.getElementById('prev-testimonial').addEventListener('click', () => {
+    current = (current - 1 + testimonials.length) % testimonials.length;
+    updateCarousel();
+  });
+
+  document.getElementById('next-testimonial').addEventListener('click', () => {
+    current = (current + 1) % testimonials.length;
+    updateCarousel();
+  });
+
+  updateCarousel();
+  window.addEventListener('resize', updateCarousel);
+</script>
+</body></html>

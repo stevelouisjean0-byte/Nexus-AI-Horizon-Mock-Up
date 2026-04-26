@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "primary": "#775a19",
+                        "background": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#d1c5b4",
+                        "error": "#ba1a1a",
+                        "outline": "#7f7667",
+                        "on-secondary-fixed": "#1c1c19",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-container": "#3a3b3b",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-fixed": "#ffdea5",
+                        "tertiary": "#5e5e5e",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "surface-container-low": "#f3f3f4",
+                        "on-surface-variant": "#4e4639",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f9f9f9",
+                        "secondary-fixed": "#e5e2dd",
+                        "on-surface": "#1a1c1c",
+                        "surface-container-highest": "#e2e2e2",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed-dim": "#c9c6c2",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-secondary-fixed-variant": "#474743",
+                        "on-primary-fixed": "#261900",
+                        "tertiary-fixed": "#e3e2e2",
+                        "on-primary-container": "#4e3700",
+                        "inverse-primary": "#e9c176",
+                        "tertiary-container": "#a5a5a5",
+                        "secondary": "#5f5e5b",
+                        "surface-dim": "#dadada",
+                        "secondary-container": "#e5e2dd",
+                        "on-secondary-container": "#656461",
+                        "primary-container": "#c5a059",
+                        "surface-variant": "#e2e2e2",
+                        "on-background": "#1a1c1c",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "inverse-surface": "#2f3131",
+                        "surface-tint": "#775a19",
+                        "primary-fixed-dim": "#e9c176",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "gutter": "32px",
+                        "section-padding": "120px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Noto Serif"],
+                        "body-lg": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "headline-md": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .executive-shadow {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+        }
+        body {
+            background-color: #FDFCFB;
+            color: #1a1c1c;
+        }
+    </style>
+</head>
+<body class="bg-surface-container-lowest font-body-md text-on-surface antialiased">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 border-b border-[#E8E4DE] bg-[#FDFCFB] shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all ease-out duration-300">
+<div class="flex justify-between items-center w-full px-12 h-24 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif font-bold tracking-tighter text-stone-900">AETHELGARD</div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-serif text-sm tracking-widest uppercase text-stone-400 hover:text-[#C5A059] transition-colors duration-500" href="#">Strategy</a>
+<a class="font-serif text-sm tracking-widest uppercase text-stone-900 border-b border-[#C5A059] pb-1" href="#">Implementation</a>
+<a class="font-serif text-sm tracking-widest uppercase text-stone-400 hover:text-[#C5A059] transition-colors duration-500" href="#">Optimization</a>
+<a class="font-serif text-sm tracking-widest uppercase text-stone-400 hover:text-[#C5A059] transition-colors duration-500" href="#">Intelligence</a>
+</div>
+<button class="font-serif text-sm tracking-widest uppercase px-6 py-2 border border-[#C5A059] text-primary hover:bg-[#C5A059] hover:text-white transition-all duration-500">Executive Portal</button>
+</div>
+</nav>
+<!-- SideNavBar (Contextual for Phased Roadmap) -->
+<aside class="fixed left-0 top-24 bottom-0 flex flex-col pt-12 h-screen w-80 border-r border-[#E8E4DE] bg-[#F8F5F2] font-serif text-sm antialiased ease-in-out duration-300 z-40">
+<div class="px-8 mb-10">
+<h3 class="font-serif text-stone-900 font-bold text-lg">Project Alpha</h3>
+<p class="text-stone-500 text-xs tracking-wider uppercase">Launch Roadmap</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center space-x-4 bg-white text-[#C5A059] font-semibold border-l-2 border-[#C5A059] px-6 py-4" href="#">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+<span>Phase I: Foundation</span>
+</a>
+<a class="flex items-center space-x-4 text-stone-500 px-6 py-4 hover:bg-[#F2EFEA] transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="lan">lan</span>
+<span>Phase II: Integration</span>
+</a>
+<a class="flex items-center space-x-4 text-stone-500 px-6 py-4 hover:bg-[#F2EFEA] transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="rocket_launch">rocket_launch</span>
+<span>Phase III: Launch</span>
+</a>
+<a class="flex items-center space-x-4 text-stone-500 px-6 py-4 hover:bg-[#F2EFEA] transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+<span>Real-time Tuning</span>
+</a>
+<a class="flex items-center space-x-4 text-stone-500 px-6 py-4 hover:bg-[#F2EFEA] transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span>Alignment Reports</span>
+</a>
+</nav>
+<div class="p-8">
+<button class="w-full py-4 bg-primary text-on-primary font-serif tracking-widest text-xs uppercase hover:bg-stone-800 transition-colors duration-300">Download Prospectus</button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-80 pt-24 min-h-screen">
+<!-- Hero Section -->
+<section class="relative w-full h-[716px] overflow-hidden flex items-center">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Modern executive office with floor-to-ceiling windows, warm natural light, minimalist designer furniture, and a quiet sense of architectural prestige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATEkSzQfeHdzqA7ccpr4v4Jsx9WjXWd3WhHQFCvXODWc1wWLweLOcuca1ZUw_tY_03BUeUYeKUtmMn-0VpQLxl4iHmNiP8OdrGQEtxBaq2XxC2gv3PZzbebQtW0dK-iiX6sH_0cg2zVonAUM6L07bBazGuGZtmqmdp0XLSdMm1guIoURe12-koXfjFXnQ-u0_fw6Bf8WLQWrn1J6WeXiZ5ufdYJCVdovLRJ3w1zTPk27o4YoYHiYG2Kj3IEC7YGxtSBmjwTLy5i0c"/>
+<div class="absolute inset-0 bg-white/40 backdrop-blur-[2px]"></div>
+<div class="relative z-10 max-w-4xl px-24">
+<span class="font-label-sm text-primary mb-6 block">STRATEGIC ROLLOUT</span>
+<h1 class="font-display-xl text-on-surface mb-8">Launch &amp; Optimization: The Intelligence Rollout</h1>
+<p class="font-body-lg text-secondary max-w-2xl">
+                    Our methodology ensures a seamless transition from legacy workflows to AI-augmented intelligence through a rigorous, phased integration that prioritizes organizational alignment and continuous performance refinement.
+                </p>
+</div>
+</section>
+<!-- Phased Rollout (Bento-style Grid) -->
+<section class="px-24 py-32 bg-surface-container-lowest">
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 mb-16">
+<h2 class="font-headline-lg text-on-surface">The Phased Lifecycle</h2>
+<div class="w-24 h-1 bg-primary-container mt-4"></div>
+</div>
+<!-- Phase I Card -->
+<div class="col-span-12 lg:col-span-4 bg-white p-12 border border-[#E8E4DE] executive-shadow">
+<span class="text-4xl font-serif text-primary-container/30 mb-8 block">01</span>
+<h3 class="font-headline-md mb-6">Phase I: Foundation</h3>
+<p class="text-secondary mb-10 font-body-md">Architectural mapping of core data silos. We establish the secure perimeter and protocol standards required for executive-level intelligence modeling.</p>
+<ul class="space-y-4 text-sm text-stone-600">
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-container mr-3 text-lg" data-icon="check_circle">check_circle</span>Data Governance Audit</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-container mr-3 text-lg" data-icon="check_circle">check_circle</span>Legacy API Tunneling</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-container mr-3 text-lg" data-icon="check_circle">check_circle</span>Compliance Layering</li>
+</ul>
+</div>
+<!-- Phase II Card -->
+<div class="col-span-12 lg:col-span-4 bg-white p-12 border border-[#E8E4DE] executive-shadow translate-y-8">
+<span class="text-4xl font-serif text-primary-container/30 mb-8 block">02</span>
+<h3 class="font-headline-md mb-6">Phase II: Integration</h3>
+<p class="text-secondary mb-10 font-body-md">Nexus AI Horizon begins deep-tissue integration with enterprise systems. Live shadowing of departmental workflows commences under controlled environments.</p>
+<ul class="space-y-4 text-sm text-stone-600">
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-container mr-3 text-lg" data-icon="check_circle">check_circle</span>Cross-Platform Sync</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-container mr-3 text-lg" data-icon="check_circle">check_circle</span>Shadow Mode Deployment</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-container mr-3 text-lg" data-icon="check_circle">check_circle</span>User Persona Calibration</li>
+</ul>
+</div>
+<!-- Phase III Card -->
+<div class="col-span-12 lg:col-span-4 bg-white p-12 border border-[#E8E4DE] executive-shadow translate-y-16">
+<span class="text-4xl font-serif text-primary-container/30 mb-8 block">03</span>
+<h3 class="font-headline-md mb-6">Phase III: Launch</h3>
+<p class="text-secondary mb-10 font-body-md">Full-scale operational deployment. AI outputs are now directed toward critical business decisions with human-in-the-loop validation.</p>
+<ul class="space-y-4 text-sm text-stone-600">
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-container mr-3 text-lg" data-icon="check_circle">check_circle</span>Live Decision Engine</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-container mr-3 text-lg" data-icon="check_circle">check_circle</span>Full Stack Adoption</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-container mr-3 text-lg" data-icon="check_circle">check_circle</span>Strategic KPI Tracking</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Real-time Fine-tuning Section -->
+<section class="px-24 py-64 bg-[#F8F5F2]">
+<div class="max-w-screen-xl mx-auto flex flex-col md:flex-row items-center gap-32">
+<div class="flex-1">
+<span class="font-label-sm text-primary uppercase mb-6 block">AGILE INTELLIGENCE</span>
+<h2 class="font-headline-lg mb-8">Real-time Fine-tuning &amp; Recalibration</h2>
+<p class="font-body-lg text-secondary mb-12">
+                        Unlike static software, Nexus AI Horizon evolves through a sophisticated feedback loop. Our tuning engine monitors model outputs against real-world outcomes, adjusting weightings to maintain peak accuracy.
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div class="p-6 bg-white border border-[#E8E4DE]">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="history_edu">history_edu</span>
+<h4 class="font-serif font-bold mb-2">Feedback Loops</h4>
+<p class="text-sm text-stone-500">Expert-led labeling to correct and refine nuances in reasoning.</p>
+</div>
+<div class="p-6 bg-white border border-[#E8E4DE]">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<h4 class="font-serif font-bold mb-2">Model Pruning</h4>
+<p class="text-sm text-stone-500">Removing inefficiencies to reduce latency and carbon footprint.</p>
+</div>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="aspect-[4/5] bg-white border border-[#E8E4DE] p-4 executive-shadow">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist dashboard showing high-end data visualizations in gold and stone tones on a pure white screen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuAXDoi0CzMOTO00MwfCupiBtn0d7tfUSaioI-4JzpHoAUvor1or_X3a4CqC5vaxbXSDdZjH-HBgKEWvH9Fl99hz2ESWoIJ-upUbqgXQCEcwtP0Il8uHEV9j5j8YRxSP-KrNMDknyK3GBgYAhxdhThGtqpq_lF64yXRSy5EPRWWuWRtEWoFFdGIzvNtQOEsAyRqFMV_iX1RE7Xh0WKtBxTWlvwss6V4AG-mtlfud0t7vWrZljxfCdB_SkQxbTV4HAPF2XwFrlqgQ4"/>
+<div class="absolute -bottom-8 -left-8 bg-primary-container p-10 text-white w-64">
+<p class="text-3xl font-serif mb-2">99.8%</p>
+<p class="text-xs uppercase tracking-widest opacity-80">Alignment Accuracy</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Strategic Alignment -->
+<section class="px-24 py-32 bg-surface-container-lowest">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="font-headline-lg mb-12">Mapping Intelligence to KPIs</h2>
+<div class="space-y-12">
+<div class="flex items-start text-left border-b border-[#E8E4DE] pb-12">
+<div class="mr-12">
+<span class="material-symbols-outlined text-4xl text-primary-container" data-icon="hub">hub</span>
+</div>
+<div>
+<h4 class="font-headline-md mb-4 text-2xl">Executive Synchronicity</h4>
+<p class="font-body-md text-secondary">Every model update is vetted against your core business objectives—Revenue Velocity, Market Penetration, and Risk Mitigation—ensuring the AI doesn't just work, but wins.</p>
+</div>
+</div>
+<div class="flex items-start text-left border-b border-[#E8E4DE] pb-12">
+<div class="mr-12">
+<span class="material-symbols-outlined text-4xl text-primary-container" data-icon="verified">verified</span>
+</div>
+<div>
+<h4 class="font-headline-md mb-4 text-2xl">Trust Architecture</h4>
+<p class="font-body-md text-secondary">AETHELGARD's proprietary 'Trust Layer' sits between raw AI output and human action, providing explainable reasoning for every prediction and recommendation.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-24 py-32">
+<div class="bg-stone-900 p-24 text-center text-white relative overflow-hidden">
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="font-display-xl mb-12 text-5xl">Ready for the New Horizon?</h2>
+<p class="text-stone-400 font-body-lg mb-12">
+                        Your transformation is unique. Secure your personalized launch roadmap and begin the integration process with our senior implementation leads.
+                    </p>
+<button class="px-12 py-6 bg-primary-container text-white font-serif uppercase tracking-widest text-sm hover:bg-white hover:text-stone-900 transition-all duration-500">
+                        Review Your Personalized Roadmap
+                    </button>
+</div>
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<img class="w-full h-full object-cover" data-alt="Abstract subtle tech patterns and circuit lines in monochromatic stone grey tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7EbaXztd8usHgU6WAj-aRi2E4u6f4yUsky1lP0nM1fuFiKBrLjDw70PV5GWTEpQhGZgQsBUWraK_vzNDTWbfK_GPLwsqtZeuJlYnCRPX1UwnRk5KJgNvP2f9l5Pc9cbEV6LKPxRHLkoMWyinxPgg_lYWhHJ-rn4JQkbUag6lnoZtXJtwvOpOLOGnoi8iTsFHcsyDdVnzzjS_stYUL4KCQNU3xIFewLE5di9id--2PtGG7GemQsSdEbYDcVS5Tr6BIJIQHBjXFyNc"/>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full border-t border-[#E8E4DE] bg-[#FDFCFB] transition-colors duration-300">
+<div class="flex justify-between items-center w-full px-12 py-12 mt-24">
+<div class="font-serif text-[10px] tracking-[0.2em] uppercase text-stone-400">
+                    © 2024 AETHELGARD CONSULTING GROUP. CONFIDENTIAL ADVISORY.
+                </div>
+<div class="flex space-x-12">
+<a class="font-serif text-[10px] tracking-[0.2em] uppercase text-stone-400 hover:text-stone-600 transition-colors duration-300" href="#">Privacy Protocol</a>
+<a class="font-serif text-[10px] tracking-[0.2em] uppercase text-stone-400 hover:text-stone-600 transition-colors duration-300" href="#">Compliance</a>
+<a class="font-serif text-[10px] tracking-[0.2em] uppercase text-stone-400 hover:text-stone-600 transition-colors duration-300" href="#">Expert Support</a>
+</div>
+</div>
+</footer>
+</main>
+</body></html>

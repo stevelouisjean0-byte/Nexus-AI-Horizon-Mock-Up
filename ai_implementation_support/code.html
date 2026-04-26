@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Implementation &amp; Support | AETHELGARD</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;600&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#775a19",
+                        "secondary-fixed-dim": "#c9c6c2",
+                        "secondary-fixed": "#e5e2dd",
+                        "on-primary-container": "#4e3700",
+                        "on-error-container": "#93000a",
+                        "outline": "#7f7667",
+                        "inverse-surface": "#2f3131",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container": "#eeeeee",
+                        "surface": "#f9f9f9",
+                        "surface-bright": "#f9f9f9",
+                        "tertiary": "#5e5e5e",
+                        "on-surface": "#1a1c1c",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "on-background": "#1a1c1c",
+                        "tertiary-container": "#a5a5a5",
+                        "secondary": "#5f5e5b",
+                        "on-secondary-fixed": "#1c1c19",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffdea5",
+                        "background": "#f9f9f9",
+                        "primary-fixed-dim": "#e9c176",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "on-tertiary-container": "#3a3b3b",
+                        "on-secondary-fixed-variant": "#474743",
+                        "surface-variant": "#e2e2e2",
+                        "inverse-primary": "#e9c176",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dadada",
+                        "on-secondary-container": "#656461",
+                        "tertiary-fixed": "#e3e2e2",
+                        "on-surface-variant": "#4e4639",
+                        "on-primary-fixed": "#261900",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "surface-container-low": "#f3f3f4",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "outline-variant": "#d1c5b4",
+                        "surface-container-highest": "#e2e2e2",
+                        "secondary-container": "#e5e2dd",
+                        "primary-container": "#c5a059",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#775a19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "gutter": "32px",
+                        "unit": "8px",
+                        "section-padding": "120px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Noto Serif"],
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "headline-md": ["Noto Serif"],
+                        "display-xl": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .parchment-gradient {
+            background: linear-gradient(180deg, #FFFFFF 0%, #FDFCFB 100%);
+        }
+        .executive-shadow {
+            box-shadow: 0 20px 40px rgba(119, 90, 25, 0.03);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-xl dark:bg-stone-950/90 border-b border-stone-100 dark:border-stone-800 shadow-[0_20px_40px_rgba(0,0,0,0.02)]">
+<div class="flex justify-between items-center px-12 py-8 max-w-[1440px] mx-auto">
+<div class="font-serif text-2xl font-semibold tracking-[0.2em] text-stone-900 dark:text-stone-50">
+                AETHELGARD
+            </div>
+<div class="hidden md:flex items-center gap-10 font-serif text-sm tracking-[0.1em] uppercase">
+<a class="text-[#C5A059] border-b border-[#C5A059] pb-1 cursor-pointer transition-transform duration-300 active:scale-95" href="#">Solutions</a>
+<a class="text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors cursor-pointer transition-transform duration-300 active:scale-95" href="#">Approach</a>
+<a class="text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors cursor-pointer transition-transform duration-300 active:scale-95" href="#">Insights</a>
+<a class="text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors cursor-pointer transition-transform duration-300 active:scale-95" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-8 py-3 font-serif text-sm tracking-[0.1em] uppercase hover:opacity-70 transition-all duration-500 ease-out cursor-pointer transition-transform duration-300 active:scale-95">
+                Inquiry
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="pt-48 pb-32 px-12 max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-6">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] mb-6 block">Implementation Excellence</span>
+<h1 class="font-display-xl text-display-xl text-on-surface mb-8">Architecting Your AI Future</h1>
+<p class="font-body-lg text-body-lg text-tertiary max-w-xl mb-10">
+                Nexus AI Horizon provides a sophisticated deployment framework designed for high-touch environments. We ensure seamless integration of intelligence into your existing architectural landscape through continuous refinement.
+            </p>
+<div class="flex gap-6">
+<button class="bg-primary text-white px-10 py-4 font-label-sm text-label-sm uppercase tracking-widest hover:opacity-90 transition-all">Start Engagement</button>
+<button class="border border-outline-variant text-on-surface px-10 py-4 font-label-sm text-label-sm uppercase tracking-widest hover:bg-surface-container transition-all">The Methodology</button>
+</div>
+</div>
+<div class="lg:col-span-6 relative">
+<div class="aspect-[4/5] w-full bg-surface-container overflow-hidden rounded-sm executive-shadow">
+<img class="w-full h-full object-cover grayscale-[20%] opacity-90" data-alt="Modern executive office with floor-to-ceiling windows overlooking a soft city skyline, minimalist marble furniture, and warm morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNKRKz7r5MAN-_6WJA1RPycpKOfjEi7xiy6WMyru0gLouYshEnB14SgkeF0eRitzlEnjFmhm_l3oJukZs9PbipLYX1LGDUdaqNGA4u3F47pglavWwuvINogF0GLtN7GPmhZu8MhHV9h9ndvapblOlCVehvnMl-aLK_SadmwRAJK19VrgERCT_o3VWxKUOjJY4KC3iqKaWdPt7ZgtaP4kcO7uGxJ_ArmSOx4f5n9-BHbfaBcDNupunj0-EB4sNiw_LDiY02hTkZcpU"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-white p-10 executive-shadow max-w-[280px] hidden xl:block">
+<p class="font-headline-md text-headline-md text-primary mb-2">99.8%</p>
+<p class="font-label-sm text-label-sm text-tertiary uppercase tracking-tighter">Systemic Accuracy Post-Deployment</p>
+</div>
+</div>
+</header>
+<!-- Implementation Timeline -->
+<section class="py-32 bg-surface-container-lowest border-y border-stone-100">
+<div class="max-w-[1440px] mx-auto px-12">
+<div class="text-center mb-24">
+<h2 class="font-headline-lg text-headline-lg mb-4">Strategic Roadmap</h2>
+<div class="w-24 h-px bg-primary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0 border-t border-stone-200">
+<!-- Phase 1 -->
+<div class="pt-12 pr-8 border-r border-stone-100 last:border-r-0 group">
+<span class="font-label-sm text-label-sm text-primary-container mb-4 block">01 / Phase 1</span>
+<h3 class="font-headline-md text-headline-md mb-6 group-hover:text-primary transition-colors">Integration Strategy</h3>
+<p class="font-body-md text-body-md text-tertiary mb-8">Defining the foundational architecture and mapping high-value AI touchpoints within your ecosystem.</p>
+<div class="flex items-center gap-2 text-primary font-label-sm text-label-sm uppercase tracking-widest">
+<span>Define Architecture</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+<!-- Phase 2 -->
+<div class="pt-12 px-8 border-r border-stone-100 last:border-r-0 group">
+<span class="font-label-sm text-label-sm text-primary-container mb-4 block">02 / Phase 2</span>
+<h3 class="font-headline-md text-headline-md mb-6 group-hover:text-primary transition-colors">Secure Deployment</h3>
+<p class="font-body-md text-body-md text-tertiary mb-8">Frictionless technical orchestration, ensuring data integrity and security protocols meet executive standards.</p>
+<div class="flex items-center gap-2 text-primary font-label-sm text-label-sm uppercase tracking-widest">
+<span>Technical Sync</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+<!-- Phase 3 -->
+<div class="pt-12 px-8 border-r border-stone-100 last:border-r-0 group">
+<span class="font-label-sm text-label-sm text-primary-container mb-4 block">03 / Phase 3</span>
+<h3 class="font-headline-md text-headline-md mb-6 group-hover:text-primary transition-colors">User Alignment</h3>
+<p class="font-body-md text-body-md text-tertiary mb-8">Bespoke training modules for leadership teams, focusing on change management and tool mastery.</p>
+<div class="flex items-center gap-2 text-primary font-label-sm text-label-sm uppercase tracking-widest">
+<span>Adoption Drive</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+<!-- Phase 4 -->
+<div class="pt-12 pl-8 group">
+<span class="font-label-sm text-label-sm text-primary-container mb-4 block">04 / Phase 4</span>
+<h3 class="font-headline-md text-headline-md mb-6 group-hover:text-primary transition-colors">Launch &amp; Optimization</h3>
+<p class="font-body-md text-body-md text-tertiary mb-8">Phased rollout with real-time fine-tuning to align outputs with evolving operational objectives.</p>
+<div class="flex items-center gap-2 text-primary font-label-sm text-label-sm uppercase tracking-widest">
+<span>Full Rollout</span>
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Continuous Refinement Section -->
+<section class="py-[120px] px-12 max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-20 items-start">
+<div class="lg:col-span-4">
+<h2 class="font-headline-lg text-headline-lg mb-8 leading-tight">Continuous Refinement &amp; Dedicated Support</h2>
+<p class="font-body-lg text-body-lg text-tertiary mb-8">Our engagement does not end at deployment. We provide an enduring layer of intelligence that evolves alongside your organization.</p>
+<div class="bg-surface-container-low p-8 rounded-sm">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="verified_user">verified_user</span>
+<p class="font-headline-md text-headline-md mb-2">Tier 1 Elite</p>
+<p class="font-body-md text-body-md text-tertiary">All implementation clients are automatically enrolled in our Premium Advisory program.</p>
+</div>
+</div>
+<div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="p-10 bg-white executive-shadow border border-stone-50">
+<div class="w-12 h-12 flex items-center justify-center bg-primary-fixed-dim/20 rounded-full mb-8">
+<span class="material-symbols-outlined text-primary" data-icon="query_stats">query_stats</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-4 text-[24px]">Performance Monitoring</h4>
+<p class="font-body-md text-body-md text-tertiary">Sub-millisecond tracking of AI response accuracy and operational throughput metrics.</p>
+</div>
+<div class="p-10 bg-white executive-shadow border border-stone-50">
+<div class="w-12 h-12 flex items-center justify-center bg-primary-fixed-dim/20 rounded-full mb-8">
+<span class="material-symbols-outlined text-primary" data-icon="model_training">model_training</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-4 text-[24px]">Adaptive Evolution</h4>
+<p class="font-body-md text-body-md text-tertiary">Asynchronous model retraining cycles to ensure your intelligence never stagnates.</p>
+</div>
+<div class="p-10 bg-white executive-shadow border border-stone-50">
+<div class="w-12 h-12 flex items-center justify-center bg-primary-fixed-dim/20 rounded-full mb-8">
+<span class="material-symbols-outlined text-primary" data-icon="support_agent">support_agent</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-4 text-[24px]">Priority Executive Support</h4>
+<p class="font-body-md text-body-md text-tertiary">Direct line to senior AI architects for systemic adjustments and strategic consultation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Graphic Section: Precision Scaling -->
+<section class="py-32 bg-stone-900 overflow-hidden relative">
+<!-- Abstract Background Detail -->
+<div class="absolute inset-0 opacity-10">
+<div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle at 2px 2px, #C5A059 1px, transparent 0); background-size: 40px 40px;"></div>
+</div>
+<div class="max-w-[1440px] mx-auto px-12 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="order-2 lg:order-1">
+<div class="relative">
+<!-- Asymmetric Bento Style Graphic -->
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-square bg-stone-800 p-8 flex flex-col justify-end">
+<span class="material-symbols-outlined text-[#C5A059] text-5xl mb-4" data-icon="hub">hub</span>
+<p class="font-label-sm text-label-sm text-stone-300 uppercase tracking-widest">Global Nodes</p>
+</div>
+<div class="aspect-square bg-[#C5A059] p-8 flex flex-col justify-end">
+<span class="material-symbols-outlined text-stone-900 text-5xl mb-4" data-icon="schema">schema</span>
+<p class="font-label-sm text-label-sm text-stone-900 uppercase tracking-widest">Logic Chains</p>
+</div>
+<div class="col-span-2 aspect-[2/1] relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Abstract architectural photography of a modern spiral staircase in white and gold, representing fluid precision and structural scaling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP4Z7l51jwsetL7pcTB8Bjp43-oTuAJMoolA71Nh4nZP9TZsXi3cbp1gjM1O6OOAeo6yLyoc2vdFYOSZJolwBcwO7qMcikAx5iJcT2yvPjVXsaQ-YMuTX3Ot4VCLhxR5SJBF9kGpn11C7BwCoK0umaYZJQ2HmFlQfgPD6imXEphbipSW7lLYhTVRnn7uskjkD3ignyJKK6XWQg7xlXws-BxE5pp85p0EICE1Jb792rUoqDoFqqgilX82ciThE_jdAt4wqiz4IQGLQ"/>
+<div class="absolute inset-0 bg-stone-900/40"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<p class="font-serif text-3xl text-white tracking-[0.2em] uppercase">Precision</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<span class="font-label-sm text-label-sm text-[#C5A059] uppercase tracking-[0.3em] mb-6 block">Infrastructure</span>
+<h2 class="font-headline-lg text-headline-lg text-stone-50 mb-8">Intelligent Infrastructure at Scale</h2>
+<p class="font-body-lg text-body-lg text-stone-400 mb-10">
+                        Our proprietary 'Precision Scaling' framework ensures that as your data grows, your performance remains consistent. We build architectures that are robust enough for global scale yet flexible enough for niche executive workflows.
+                    </p>
+<ul class="space-y-6">
+<li class="flex items-center gap-4 text-stone-300">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="done_all">done_all</span>
+<span class="font-body-md text-body-md">Sub-second latency across global regions</span>
+</li>
+<li class="flex items-center gap-4 text-stone-300">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="done_all">done_all</span>
+<span class="font-body-md text-body-md">Immutable security ledger for all model inputs</span>
+</li>
+<li class="flex items-center gap-4 text-stone-300">
+<span class="material-symbols-outlined text-[#C5A059]" data-icon="done_all">done_all</span>
+<span class="font-body-md text-body-md">Carbon-optimized compute scheduling</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-[160px] px-12 bg-white text-center">
+<div class="max-w-4xl mx-auto">
+<h2 class="font-display-xl text-display-xl mb-10">Discuss Your Deployment Roadmap</h2>
+<p class="font-body-lg text-body-lg text-tertiary mb-12">
+                Allow our senior partners to design a bespoke implementation strategy tailored to your organization’s specific needs. Luxury performance requires meticulous planning.
+            </p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-primary text-white px-12 py-5 font-label-sm text-label-sm uppercase tracking-widest hover:opacity-90 transition-all executive-shadow">Request Consultation</button>
+<button class="border border-outline-variant text-on-surface px-12 py-5 font-label-sm text-label-sm uppercase tracking-widest hover:bg-surface-container transition-all">View Case Studies</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-20 px-12 border-t border-stone-200 dark:border-stone-900 bg-[#FDFCFB] dark:bg-stone-950">
+<div class="flex flex-col md:flex-row justify-between items-start gap-12 max-w-7xl mx-auto">
+<div>
+<div class="font-serif text-lg font-light tracking-widest text-stone-800 dark:text-stone-200 mb-6">AETHELGARD</div>
+<p class="font-serif text-xs tracking-widest text-stone-500 uppercase max-w-xs leading-loose">Pioneering the intersection of artificial intelligence and executive excellence.</p>
+</div>
+<div class="grid grid-cols-2 gap-x-24 gap-y-8">
+<div class="flex flex-col gap-4">
+<a class="font-serif text-xs tracking-widest text-stone-400 hover:text-[#C5A059] transition-colors hover:translate-x-1 transition-transform duration-300" href="#">Privacy Policy</a>
+<a class="font-serif text-xs tracking-widest text-stone-400 hover:text-[#C5A059] transition-colors hover:translate-x-1 transition-transform duration-300" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-4">
+<a class="font-serif text-xs tracking-widest text-stone-400 hover:text-[#C5A059] transition-colors hover:translate-x-1 transition-transform duration-300" href="#">Executive Support</a>
+<a class="font-serif text-xs tracking-widest text-stone-400 hover:text-[#C5A059] transition-colors hover:translate-x-1 transition-transform duration-300" href="#">Contact</a>
+</div>
+</div>
+<div class="md:text-right">
+<p class="font-serif text-xs tracking-widest text-stone-500 uppercase">© 2024 Aethelgard Executive. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1a1c1c",
+                    "tertiary-fixed": "#e3e2e2",
+                    "surface-container-high": "#e8e8e8",
+                    "secondary-fixed": "#e5e2dd",
+                    "tertiary": "#5e5e5e",
+                    "surface-dim": "#dadada",
+                    "outline": "#7f7667",
+                    "on-secondary-container": "#656461",
+                    "inverse-on-surface": "#f0f1f1",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "outline-variant": "#d1c5b4",
+                    "primary-fixed": "#ffdea5",
+                    "on-surface-variant": "#4e4639",
+                    "surface-tint": "#775a19",
+                    "surface-container-highest": "#e2e2e2",
+                    "inverse-primary": "#e9c176",
+                    "surface-bright": "#f9f9f9",
+                    "on-secondary": "#ffffff",
+                    "background": "#f9f9f9",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f3f3f4",
+                    "on-primary-container": "#4e3700",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-container": "#a5a5a5",
+                    "secondary-fixed-dim": "#c9c6c2",
+                    "secondary": "#5f5e5b",
+                    "on-tertiary-container": "#3a3b3b",
+                    "on-background": "#1a1c1c",
+                    "inverse-surface": "#2f3131",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#1c1c19",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#e5e2dd",
+                    "error-container": "#ffdad6",
+                    "surface": "#f9f9f9",
+                    "primary-fixed-dim": "#e9c176",
+                    "primary-container": "#c5a059",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#261900",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#474743",
+                    "surface-container": "#eeeeee",
+                    "primary": "#775a19"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-padding": "120px",
+                    "margin-mobile": "20px",
+                    "gutter": "32px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Manrope"],
+                    "headline-lg": ["Noto Serif"],
+                    "display-xl": ["Noto Serif"],
+                    "headline-md": ["Noto Serif"],
+                    "body-lg": ["Manrope"],
+                    "body-md": ["Manrope"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface selection:bg-primary-fixed">
+<nav class="bg-white/80 backdrop-blur-md border-b border-stone-200/50 shadow-sm shadow-stone-200/20 docked full-width top-0 z-50 fixed w-full">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 h-20">
+<div class="text-xl font-bold tracking-widest text-stone-900 font-headline-lg">NEXUS AI HORIZON</div>
+<div class="hidden md:flex items-center space-x-8 font-noto-serif tracking-tight">
+<a class="text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">Expertise</a>
+<a class="text-yellow-600 border-b border-yellow-600 pb-1" href="#">Case Studies</a>
+<a class="text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">Intelligence</a>
+<a class="text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">About</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-sm uppercase hover:opacity-80 transition-opacity duration-300">
+                Consultation
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<section class="max-w-7xl mx-auto px-8 py-24 flex flex-col items-center text-center">
+<div class="mb-6">
+<span class="font-label-sm text-primary uppercase tracking-widest bg-secondary-container px-4 py-1">Case Study: Nexus AI Horizon Logistics</span>
+</div>
+<h1 class="font-display-xl text-on-surface max-w-5xl mb-12">
+                Optimizing Global Supply Chains with Predictive Analytics
+            </h1>
+<div class="w-full h-[600px] bg-surface-container-high relative overflow-hidden group">
+<img alt="Logistics Hub" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern logistics hub in daylight with sunlight streaming through large windows onto organized shipping containers and automated machinery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoLMbDYgjEoXSFgD9T1pn5KKkqKWJH8466ERIY4JuH00-54CAReK2ndiI1dOYSGUTP0yvqGm2rIfOHao_LhCHKSUQekILwwf-0EQaf1EscT_ZH00ReddpI-nCXEOg-xPDNydo0VTuASOTIs9hmMMnPVG2bJG94E8ngcN-bx63a3QHhDX8gOoip916I3TQwwjHY8GhKdqCB5_cOn_71RAmJepf86DlaFwJsrrgZ7vwfKa10700X4XDSPC5v_XOC6kHLwJNiPEDeVNo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/20 to-transparent"></div>
+</div>
+</section>
+<section class="max-w-7xl mx-auto px-8 py-24 grid grid-cols-12 gap-gutter items-start">
+<div class="col-span-12 md:col-span-4 sticky top-32">
+<div class="p-10 bg-white shadow-[0px_20px_40px_rgba(232,228,222,0.5)] border border-outline-variant/30">
+<h3 class="font-headline-md mb-8 text-on-surface">The Objective</h3>
+<p class="font-body-lg text-tertiary mb-12 leading-relaxed">
+                        To navigate the complexities of peak demand cycles while maintaining rigorous operational efficiency across a multi-continent supply chain network.
+                    </p>
+<div class="space-y-8">
+<div>
+<div class="font-display-xl text-primary font-bold">22%</div>
+<div class="font-label-sm uppercase text-outline">Reduction in overhead costs</div>
+</div>
+<div>
+<div class="font-display-xl text-primary font-bold">14.5%</div>
+<div class="font-label-sm uppercase text-outline">Increase in throughput</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-12 md:col-span-7 md:col-start-6 space-y-16">
+<div>
+<h2 class="font-headline-lg mb-6 text-on-surface">The Challenge of Scaling</h2>
+<p class="font-body-lg text-on-surface-variant leading-relaxed">Nexus AI Horizon Logistics faced a critical bottleneck during seasonal surges. Traditional forecasting models failed to account for volatile fuel prices and shifting maritime routes, leading to an 18% increase in operational drift. The mandate was clear: evolve from reactive management to proactive architecting.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="aspect-square bg-surface-container overflow-hidden">
+<img alt="Executive Strategy" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Confident executive in a professional setting looking focused at a tablet with warm ambient indoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSsByic-IrWwnbp_14H6S4_lbhDrHXkIhk166D-25vk1jjoP1Kg7rSYDs38oNCIW9BYRaFRAHEFdH0QOrPN1MuR32N2qjsxo_YZxqxD5M3pF32P3wH1-Rv69trjY6z2zTD-MnBHQDFD-wS5FuvEdk_Tgk989RyTNKlqHsn9P5Sy1HzIOb7qcT74WeKUWd-zT4L3EO4ZJNNyqCNx1sk_H1COe7biOTUDjBowdQTFA4jKYQbkcsmthb7pe9pJNYgX2ZPyuMJ92kUQLE"/>
+</div>
+<div class="flex flex-col justify-center space-y-4">
+<span class="material-symbols-outlined text-primary text-4xl">analytics</span>
+<h4 class="font-headline-md">Predictive Architecture</h4>
+<p class="font-body-md text-tertiary">
+                            Implementing high-fidelity data nodes at every touchpoint allowed for real-time recalibration of global assets.
+                        </p>
+</div>
+</div>
+<div class="bg-primary-container/10 p-12 border-l-4 border-primary">
+<span class="material-symbols-outlined text-primary mb-4" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<blockquote class="font-headline-md text-on-primary-container italic mb-6">"The integration of Nexus AI Horizon's predictive models didn't just save us money; it gave us back the luxury of time and strategic clarity during our busiest quarter on record."</blockquote>
+<cite class="font-label-sm uppercase tracking-widest text-on-surface">— Director of Operations, Nexus AI Horizon Logistics</cite>
+</div>
+<div>
+<h2 class="font-headline-lg mb-6 text-on-surface">Operational Synthesis</h2>
+<p class="font-body-lg text-on-surface-variant leading-relaxed">Nexus AI Horizon Logistics faced a critical bottleneck during seasonal surges. Traditional forecasting models failed to account for volatile fuel prices and shifting maritime routes, leading to an 18% increase in operational drift. The mandate was clear: evolve from reactive management to proactive architecting.</p>
+</div>
+</div>
+</section>
+<section class="bg-surface-container-low py-24">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="font-headline-lg text-center mb-16">Intelligence Matrix</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white p-10 shadow-sm border border-outline-variant/20 flex flex-col h-full">
+<div class="mb-8 w-12 h-12 bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">hub</span>
+</div>
+<h4 class="font-headline-md mb-4 text-on-surface">Integrated Nodes</h4>
+<p class="font-body-md text-tertiary mb-8">Synchronizing port data with terrestrial transport fleets for zero-lag handovers.</p>
+<a class="mt-auto font-label-sm text-primary uppercase flex items-center group" href="#">
+                            Technical Brief <span class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="bg-white p-10 shadow-sm border border-outline-variant/20 flex flex-col h-full">
+<div class="mb-8 w-12 h-12 bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">timeline</span>
+</div>
+<h4 class="font-headline-md mb-4 text-on-surface">Demand Smoothing</h4>
+<p class="font-body-md text-tertiary mb-8">AI-driven labor allocation that reduces idle time by 30% across regional hubs.</p>
+<a class="mt-auto font-label-sm text-primary uppercase flex items-center group" href="#">
+                            Technical Brief <span class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="bg-white p-10 shadow-sm border border-outline-variant/20 flex flex-col h-full">
+<div class="mb-8 w-12 h-12 bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">security</span>
+</div>
+<h4 class="font-headline-md mb-4 text-on-surface">Risk Mitigation</h4>
+<p class="font-body-md text-tertiary mb-8">Automated rerouting protocols triggered by early-warning weather and geopolitical signals.</p>
+<a class="mt-auto font-label-sm text-primary uppercase flex items-center group" href="#">
+                            Technical Brief <span class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-7xl mx-auto px-8 py-32 text-center">
+<div class="max-w-3xl mx-auto space-y-8">
+<h2 class="font-display-xl">Ready to architect your intelligence?</h2>
+<p class="font-body-lg text-tertiary">Our executive briefing explores how predictive analytics can be tailored to your specific operational landscape.</p>
+<div class="flex flex-col md:flex-row gap-4 justify-center pt-8">
+<button class="bg-stone-900 text-white px-10 py-4 font-label-sm uppercase hover:bg-stone-800 transition-colors">Request Executive Briefing</button>
+<button class="border border-stone-300 text-stone-900 px-10 py-4 font-label-sm uppercase hover:bg-stone-50 transition-colors">Contact Our Specialists</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-stone-50 border-t border-stone-200">
+<div class="max-w-7xl mx-auto py-20 px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-lg font-semibold text-stone-900 font-headline-lg">NEXUS AI HORIZON</div>
+<div class="flex flex-wrap justify-center gap-8 font-label-sm text-stone-400 uppercase tracking-widest">
+<a class="hover:text-yellow-600 transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-yellow-600 transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-yellow-600 transition-colors" href="#">Executive Briefing</a>
+<a class="hover:text-yellow-600 transition-colors" href="#">Contact</a>
+</div>
+<div class="font-label-sm text-stone-400 uppercase tracking-widest">© 2024 NEXUS AI HORIZON. ARCHITECTING INTELLIGENCE.</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@400;600;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1a1c1c",
+                    "tertiary-fixed": "#e3e2e2",
+                    "surface-container-high": "#e8e8e8",
+                    "secondary-fixed": "#e5e2dd",
+                    "tertiary": "#5e5e5e",
+                    "surface-dim": "#dadada",
+                    "outline": "#7f7667",
+                    "on-secondary-container": "#656461",
+                    "inverse-on-surface": "#f0f1f1",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "outline-variant": "#d1c5b4",
+                    "primary-fixed": "#ffdea5",
+                    "on-surface-variant": "#4e4639",
+                    "surface-tint": "#775a19",
+                    "surface-container-highest": "#e2e2e2",
+                    "inverse-primary": "#e9c176",
+                    "surface-bright": "#f9f9f9",
+                    "on-secondary": "#ffffff",
+                    "background": "#f9f9f9",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f3f3f4",
+                    "on-primary-container": "#4e3700",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-container": "#a5a5a5",
+                    "secondary-fixed-dim": "#c9c6c2",
+                    "secondary": "#5f5e5b",
+                    "on-tertiary-container": "#3a3b3b",
+                    "on-background": "#1a1c1c",
+                    "inverse-surface": "#2f3131",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#1c1c19",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#e5e2dd",
+                    "error-container": "#ffdad6",
+                    "surface": "#f9f9f9",
+                    "primary-fixed-dim": "#e9c176",
+                    "primary-container": "#c5a059",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#261900",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#474743",
+                    "surface-container": "#eeeeee",
+                    "primary": "#775a19"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-padding": "120px",
+                    "margin-mobile": "20px",
+                    "gutter": "32px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Manrope"],
+                    "headline-lg": ["Noto Serif"],
+                    "display-xl": ["Noto Serif"],
+                    "headline-md": ["Noto Serif"],
+                    "body-lg": ["Manrope"],
+                    "body-md": ["Manrope"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px rgba(232, 228, 222, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed-variant">
+<!-- Top Navigation Bar -->
+<nav class="bg-white/80 backdrop-blur-md border-b border-stone-200/50 shadow-sm shadow-stone-200/20 fixed w-full top-0 z-50">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 h-20">
+<div class="text-xl font-bold tracking-widest text-stone-900 font-noto-serif uppercase">AURELIAN AI</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-noto-serif tracking-tight text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">Expertise</a>
+<a class="font-noto-serif tracking-tight text-yellow-600 border-b border-yellow-600 pb-1" href="#">Case Studies</a>
+<a class="font-noto-serif tracking-tight text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">Intelligence</a>
+<a class="font-noto-serif tracking-tight text-stone-500 hover:text-stone-900 transition-colors duration-300" href="#">About</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 font-label-sm uppercase tracking-widest hover:opacity-80 transition-opacity duration-300">
+                Consultation
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-90 brightness-110" data-alt="Luxurious high-rise boardroom with floor-to-ceiling windows overlooking a crisp New York City skyline at sunset, soft warm interior lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjdImMgZgtTtzKUG_kX9XALRNUNJXH4tVPh3GNV7kw2syHqWViuYeIG9jvEw-x3JBQoPD-R8NgZwErYHq-7f--0l1tjkByUO9KOVfj2EaRb5tB1cPsemVjavFqwglSdVkIW8uZ89vhwy5sl0FAcORB39qwv8dkrVZ6rEpzb4RkRI8fiWKp2Pk3I9HmfG-R1nKl-GB7BXzNUdZ8iadCwDIMmIOE2yXHjkjhrJqQ3IMLMRrLh0jJRIt3c9uuzDfRyPwFGx7Zpnal7ow"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<span class="font-label-sm text-primary uppercase tracking-[0.3em] block mb-6">Partner Feature: Thorne &amp; Co.</span>
+<h1 class="font-display-xl text-on-surface mb-8">Strategic AI Governance for Global Leaders</h1>
+<p class="font-body-lg text-tertiary mb-10 leading-relaxed max-w-xl">
+                        Architecting a robust ethical framework for the integration of generative intelligence across a multi-continental enterprise, ensuring prestige and compliance.
+                    </p>
+<div class="flex items-center gap-12 border-l border-outline-variant pl-8">
+<div>
+<p class="font-label-sm text-primary uppercase mb-1">Impact</p>
+<p class="font-headline-md text-on-surface">94% Alignment</p>
+</div>
+<div>
+<p class="font-label-sm text-primary uppercase mb-1">Result</p>
+<p class="font-headline-md text-on-surface">Global Scale</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Executive Summary Section -->
+<section class="py-[120px] bg-white">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+<div class="md:col-span-4">
+<h2 class="font-headline-lg text-on-surface mb-6">The Mandate</h2>
+<div class="w-16 h-[2px] bg-primary-container mb-8"></div>
+<p class="font-body-md text-tertiary leading-loose">
+                            Thorne &amp; Co., a premier global advisory firm, required a transition into AI-enhanced operations without compromising the human-centric discretion that defines their brand. The challenge was to implement AI governance that matched their elite standing in the financial capital.
+                        </p>
+</div>
+<div class="md:col-span-7 md:col-start-6">
+<div class="bg-surface-container-low p-12 editorial-shadow">
+<span class="material-symbols-outlined text-primary text-5xl mb-6" data-icon="format_quote">format_quote</span>
+<p class="font-headline-md italic text-on-surface-variant leading-snug mb-8">
+                                "The implementation of Aurelian's AI Governance didn't just automate our processes—it fortified our reputation for rigorous ethical excellence in an era of digital uncertainty."
+                            </p>
+<p class="font-label-sm text-on-surface uppercase tracking-widest">— Julian Thorne, Senior Managing Partner</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Analysis -->
+<section class="py-[120px] bg-stone-50">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-20 text-center">
+<span class="font-label-sm text-primary uppercase tracking-widest block mb-4">Implementation Architecture</span>
+<h2 class="font-headline-lg text-on-surface">The Intelligence Roadmap</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Column 1 -->
+<div class="space-y-8">
+<div class="bg-white p-10 editorial-shadow h-full flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-primary-fixed-dim rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-primary-fixed-variant" data-icon="policy">policy</span>
+</div>
+<h3 class="font-headline-md text-on-surface mb-4">Ethical Bedrock</h3>
+<p class="font-body-md text-tertiary">Custom ethical guardrails specifically designed for executive-level discretion and data privacy.</p>
+</div>
+</div>
+</div>
+<!-- Column 2 -->
+<div class="space-y-8 md:pt-12">
+<div class="bg-on-surface text-white p-10 editorial-shadow h-full flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-primary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-white" data-icon="hub">hub</span>
+</div>
+<h3 class="font-headline-md text-surface-bright mb-4">Global Network</h3>
+<p class="font-body-md text-surface-variant">Infrastructure optimized for multi-jurisdictional compliance across NYC, London, and Tokyo.</p>
+</div>
+<div class="mt-8 pt-8 border-t border-white/10">
+<span class="font-label-sm uppercase tracking-widest text-primary-fixed">Status: Fully Operational</span>
+</div>
+</div>
+</div>
+<!-- Column 3 -->
+<div class="space-y-8">
+<div class="bg-white p-10 editorial-shadow h-full flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-secondary-fixed" data-icon="analytics">analytics</span>
+</div>
+<h3 class="font-headline-md text-on-surface mb-4">Quantified Risk</h3>
+<p class="font-body-md text-tertiary">Real-time sentiment and risk analysis dashboards for the executive board.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Result Section -->
+<section class="py-[120px] bg-white overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1">
+<h2 class="font-headline-lg text-on-surface mb-8">Secured International Expansion</h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<span class="font-headline-md text-primary opacity-30">01</span>
+<div>
+<h4 class="font-label-sm text-on-surface uppercase mb-2">Discovery Phase</h4>
+<p class="font-body-md text-tertiary">Comprehensive audit of existing heritage systems and identifying points of high-value AI leverage.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="font-headline-md text-primary opacity-30">02</span>
+<div>
+<h4 class="font-label-sm text-on-surface uppercase mb-2">Infrastructure Alignment</h4>
+<p class="font-body-md text-tertiary">Bespoke deployment of Aurelian's Enterprise Core, tailored to the specific aesthetics of the firm's client reporting.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="font-headline-md text-primary opacity-30">03</span>
+<div>
+<h4 class="font-label-sm text-on-surface uppercase mb-2">Expansion Roadmap</h4>
+<p class="font-body-md text-tertiary">Delivery of a 3-year roadmap focused on hyper-personalized client engagement via ethical AI.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex-1 relative">
+<img class="w-full aspect-[4/5] object-cover editorial-shadow" data-alt="Close-up of high-quality architectural glass and steel details of a modern skyscraper reflected in morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtnJs2piyc9YDgz2OTdk32fzx4HA3FgZjEsCzK1XeZ-eHQ87go16zt269omACYRCdwd9SBBHzE2cP_rq97_sm45PoWWVqTabIiGSF6NLnK9Oy4WJqhVYYMX7oU3eJwE-X0atZfVt3RjyPutYcqGtH_6KnKIGglGjGGL5OrFnSXz1aCpZK5iy95PiriRDpHl5HTjNIm8aJ_aD3zr7zp37hvzGymkiDD-__pJ8MUdJ7sV1Zj2MdNmrrLklPGh_muV1GTLpif4Ujt3xg"/>
+<div class="absolute -bottom-8 -left-8 bg-primary p-8 max-w-[240px]">
+<p class="text-white font-headline-md leading-none mb-2">40%</p>
+<p class="text-white/80 font-label-sm uppercase tracking-widest">Efficiency Increase in Research Analysis</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-[120px] bg-secondary-container">
+<div class="max-w-7xl mx-auto px-8 text-center">
+<h2 class="font-display-xl text-on-surface mb-8">Architecting Your Intelligence Legacy</h2>
+<p class="font-body-lg text-on-secondary-container mb-12 max-w-2xl mx-auto">
+                    Contact our executive briefing team to discuss how Strategic AI Governance can redefine your organization's global footprint.
+                </p>
+<button class="bg-on-surface text-surface-container-lowest px-12 py-5 font-label-sm uppercase tracking-widest hover:opacity-90 transition-all duration-300">
+                    Request Executive Briefing
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-50 border-t border-stone-200">
+<div class="max-w-7xl mx-auto py-20 px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-lg font-semibold text-stone-900 font-noto-serif">AURELIAN AI</div>
+<div class="flex gap-10">
+<a class="font-label-sm text-stone-400 uppercase tracking-widest hover:text-yellow-600 transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-stone-400 uppercase tracking-widest hover:text-yellow-600 transition-colors" href="#">Terms of Service</a>
+<a class="font-label-sm text-stone-400 uppercase tracking-widest hover:text-yellow-600 transition-colors" href="#">Executive Briefing</a>
+<a class="font-label-sm text-stone-400 uppercase tracking-widest hover:text-yellow-600 transition-colors" href="#">Contact</a>
+</div>
+<div class="font-label-sm text-stone-400 uppercase tracking-widest">
+                © 2024 AURELIAN AI. ARCHITECTING INTELLIGENCE.
+            </div>
+</div>
+</footer>
+</body></html>

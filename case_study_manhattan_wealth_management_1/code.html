@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Case Study: Manhattan Wealth Management | AURELIAN AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#1a1c1c",
+                        "tertiary-fixed": "#e3e2e2",
+                        "surface-container-high": "#e8e8e8",
+                        "secondary-fixed": "#e5e2dd",
+                        "tertiary": "#5e5e5e",
+                        "surface-dim": "#dadada",
+                        "outline": "#7f7667",
+                        "on-secondary-container": "#656461",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "outline-variant": "#d1c5b4",
+                        "primary-fixed": "#ffdea5",
+                        "on-surface-variant": "#4e4639",
+                        "surface-tint": "#775a19",
+                        "surface-container-highest": "#e2e2e2",
+                        "inverse-primary": "#e9c176",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary": "#ffffff",
+                        "background": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f3f4",
+                        "on-primary-container": "#4e3700",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "tertiary-container": "#a5a5a5",
+                        "secondary-fixed-dim": "#c9c6c2",
+                        "secondary": "#5f5e5b",
+                        "on-tertiary-container": "#3a3b3b",
+                        "on-background": "#1a1c1c",
+                        "inverse-surface": "#2f3131",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#1c1c19",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#e5e2dd",
+                        "error-container": "#ffdad6",
+                        "surface": "#f9f9f9",
+                        "primary-fixed-dim": "#e9c176",
+                        "primary-container": "#c5a059",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#261900",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#474743",
+                        "surface-container": "#eeeeee",
+                        "primary": "#775a19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-padding": "120px",
+                        "margin-mobile": "20px",
+                        "gutter": "32px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Manrope"],
+                        "headline-lg": ["Noto Serif"],
+                        "display-xl": ["Noto Serif"],
+                        "headline-md": ["Noto Serif"],
+                        "body-lg": ["Manrope"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .ambient-shadow {
+            box-shadow: 0 20px 40px -15px rgba(232, 228, 222, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopNavBar -->
+<header class="fixed w-full top-0 z-50 bg-white/80 dark:bg-stone-950/80 backdrop-blur-md border-b border-stone-200/50 dark:border-stone-800/50 shadow-sm shadow-stone-200/20">
+<nav class="max-w-7xl mx-auto flex justify-between items-center px-8 h-20">
+<div class="text-xl font-bold tracking-widest text-stone-900 dark:text-stone-50 font-noto-serif tracking-tight">AURELIAN AI</div>
+<div class="hidden md:flex items-center space-gap-8 gap-x-12">
+<a class="font-noto-serif tracking-tight text-sm text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300" href="#">Expertise</a>
+<a class="font-noto-serif tracking-tight text-sm text-yellow-600 dark:text-yellow-500 border-b border-yellow-600 dark:border-yellow-500 pb-1" href="#">Case Studies</a>
+<a class="font-noto-serif tracking-tight text-sm text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300" href="#">Intelligence</a>
+<a class="font-noto-serif tracking-tight text-sm text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300" href="#">About</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-sm uppercase hover:opacity-80 transition-opacity duration-300">Consultation</button>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[819px] flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8 w-full grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<span class="font-label-sm text-primary uppercase mb-6 block">Case Study: Manhattan Wealth Management</span>
+<h1 class="font-display-xl text-on-surface mb-8">Transforming Legacy Wealth with AI Intelligence</h1>
+<p class="font-body-lg text-tertiary max-w-lg mb-10">Modernizing the bedrock of Manhattan high-net-worth management through bespoke neural architecture.</p>
+<div class="flex items-center gap-12">
+<div>
+<div class="font-display-xl text-primary leading-none">300%</div>
+<div class="font-label-sm uppercase text-outline mt-2">Increase in client time</div>
+</div>
+<div class="h-16 w-px bg-outline-variant"></div>
+<div>
+<div class="font-display-xl text-primary leading-none">2.4s</div>
+<div class="font-label-sm uppercase text-outline mt-2">Data Retrieval Latency</div>
+</div>
+</div>
+</div>
+<div class="relative h-[614px] md:h-[716px]">
+<img alt="Luxury Manhattan Office" class="w-full h-full object-cover grayscale-[0.2] contrast-[1.05]" data-alt="Modern high-end NYC office interior with floor-to-ceiling windows overlooking Manhattan skyline at morning light, minimalist furniture and warm wood accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCK5_sD68wLMelTjHEUAaXgwGsQhI_0aItKkqi1KcOZYRFMtO529YasLha0eob46hpRJg0f2wzoXzLPdnmWiOzbTVvYgoKBj1gut08PHTrHCvDjCC0nPG32qhH19zKUXYdX4BrKGQbrlqEAIO5FgoW-2KYjzezxC0CkpRP3FPAReP-Zcet5xGS5HDxgbOMx_2BBdTl5zrP0inN7kipwe5nlBK-ZPI1hAlLWaVUansfv32x8q2b9ohaWp825SN4KLeGEyV4aT76_tc"/>
+<div class="absolute -bottom-8 -left-8 bg-white p-8 ambient-shadow max-w-xs">
+<p class="font-noto-serif italic text-on-surface-variant">"AURELIAN AI didn't just give us a tool; they redefined how our partners interact with global market data."</p>
+<p class="font-label-sm text-primary mt-4 uppercase">— Managing Director</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Challenge Section -->
+<section class="py-section-padding bg-white">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4">
+<h2 class="font-headline-lg sticky top-32">The Challenge of Fragmented Data</h2>
+</div>
+<div class="md:col-span-7 md:col-start-6">
+<div class="space-y-12">
+<p class="font-body-lg text-on-surface">For decades, Manhattan Wealth Management operated on a bedrock of institutional knowledge, yet their digital infrastructure remained siloed. Legacy systems created a 'data fog' where client portfolios, real-time market shifts, and historical performance lived in separate, incompatible universes.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div class="p-8 bg-surface-container-low border border-outline-variant">
+<span class="material-symbols-outlined text-primary mb-4">analytics</span>
+<h4 class="font-label-sm uppercase mb-2">Manual Aggregation</h4>
+<p class="font-body-md text-tertiary">Analysts spent 15+ hours weekly manually reconciling data from four different legacy platforms.</p>
+</div>
+<div class="p-8 bg-surface-container-low border border-outline-variant">
+<span class="material-symbols-outlined text-primary mb-4">speed</span>
+<h4 class="font-label-sm uppercase mb-2">Decision Latency</h4>
+<p class="font-body-md text-tertiary">Portfolio adjustments lagged behind market movements due to slow batch-processing intervals.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Implementation (Bento Grid) -->
+<section class="py-section-padding bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-8">
+<div class="text-center mb-24">
+<span class="font-label-sm text-primary uppercase">The Solution</span>
+<h2 class="font-headline-lg mt-4">Architecting the Unified Intelligence Layer</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="md:col-span-2 bg-white p-12 ambient-shadow flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md mb-6">Neural Knowledge Graph</h3>
+<p class="font-body-md text-tertiary max-w-lg">We synthesized disparate data streams into a singular, interconnected graph. This allows the AI to understand relationships between geopolitical events and specific client asset classes in real-time.</p>
+</div>
+<div class="mt-12 h-64 bg-surface-container border border-stone-100 relative overflow-hidden">
+<img class="w-full h-full object-cover opacity-80" data-alt="Close-up of a high-resolution data visualization screen showing complex golden glowing nodes and connecting lines on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnLWeMcyRSlwzWCYOJC5hd_kYOz6zYrrT9_wIcchL7jOsieV5LOPXK5qrp-0sRNc2TKY9j5pqwvAZnqgH3amAyzRjAG0xq8xaSsg2kQIfhLpHn8jNwzAIWFbgzAOLbALM8F-UmtQWeR66Mr5mPT8n33uUrwWthZut62OCSM-GeU8YRu3mQssMHb2f-Q2wS1W2RZuSoBCvY4vPb48J0gnPMuClD1kbWQz1LpojXOPBNWIMjpXqhQ2DQBtkrQL7jasR8-3JslbHbz_M"/>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-primary text-on-primary p-12 flex flex-col justify-center">
+<span class="material-symbols-outlined text-4xl mb-6">auto_awesome</span>
+<h3 class="font-headline-md mb-6">Autonomous Insight Generation</h3>
+<p class="font-body-md opacity-90">The system proactively flags portfolio risks before human analysts identify the trend, delivering 'Morning Briefs' to every partner at 6:00 AM EST.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-secondary-container p-12 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md mb-6">Executive Interface</h3>
+<p class="font-body-md text-on-secondary-container">A minimalist, luminous dashboard designed for iPads, allowing partners to present complex scenarios to clients during luncheons with zero friction.</p>
+</div>
+<div class="mt-8">
+<img class="w-full h-40 object-cover" data-alt="Minimalist tablet interface showing elegant financial charts with thin gold lines and soft shadows on a white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9VmqaLC-qLMPtu994WUFLvn3DsNmZ-7MBx3dyO4tzAVqCoYPlF_kSLAQL2MnYnUOHVtEx26mNT00znrFenxiXCvVE4iNjEUYkS3wlXXsMS7arh9c-r5A4u8MqDr75BJS7lMxXW-VvPePLlGB3fty4ow2tK90K_ZY-bR5vrlh4_Q0s8nW3l3YqHolaCdckdlDLkATExt5xi2hvNnvCqVJgawFbbfxmYFp01SETYAHfRiPtF3MnZaHcSRoa57CiUE9t5kcOpcUpcdQ"/>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="md:col-span-2 bg-white p-12 ambient-shadow grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div>
+<h3 class="font-headline-md mb-6">Secure Legacy Tunnel</h3>
+<p class="font-body-md text-tertiary">Our proprietary bridging tech allowed for zero-downtime implementation, wrapping existing mainframes in a modern API layer without compromising 40 years of encrypted records.</p>
+</div>
+<div class="space-y-4">
+<div class="h-1 bg-surface-container-high w-full">
+<div class="h-full bg-primary w-full transition-all duration-1000"></div>
+</div>
+<div class="flex justify-between font-label-sm uppercase text-outline">
+<span>Security Compliance</span>
+<span>100%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Results Section -->
+<section class="py-section-padding bg-on-surface text-white">
+<div class="max-w-7xl mx-auto px-8 text-center">
+<h2 class="font-headline-lg mb-20">Measuring the Impact</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div>
+<div class="font-display-xl text-primary mb-4">300%</div>
+<h4 class="font-label-sm uppercase tracking-widest text-surface-variant">Client-Facing Hours</h4>
+<p class="mt-6 text-tertiary-fixed font-body-md">Partners transitioned from back-office management to high-value relationship building.</p>
+</div>
+<div>
+<div class="font-display-xl text-primary mb-4">98%</div>
+<h4 class="font-label-sm uppercase tracking-widest text-surface-variant">Prediction Accuracy</h4>
+<p class="mt-6 text-tertiary-fixed font-body-md">AI-driven market forecasting outperformed previous human-led quarterly projections.</p>
+</div>
+<div>
+<div class="font-display-xl text-primary mb-4">Zero</div>
+<h4 class="font-label-sm uppercase tracking-widest text-surface-variant">Security Incidents</h4>
+<p class="mt-6 text-tertiary-fixed font-body-md">Implemented SOC2-compliant encryption at every node of the neural network.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final Quote / CTA -->
+<section class="py-section-padding bg-white relative">
+<div class="max-w-4xl mx-auto px-8 text-center">
+<span class="material-symbols-outlined text-primary-container text-6xl mb-8" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<blockquote class="font-headline-lg text-on-surface-variant mb-12 leading-relaxed">
+                    "The intelligence provided by AURELIAN AI has effectively added a decade of technological evolution to our firm in less than twelve months."
+                </blockquote>
+<div class="flex flex-col items-center">
+<div class="w-16 h-16 rounded-full overflow-hidden mb-4">
+<img alt="Executive portrait" data-alt="Professional portrait of a middle-aged executive in a charcoal suit, clean background, soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_Bzyc161dT5cpXcvmnjCXJxLyJqTLUBEEzrtTReYDmrSUr2-FL6es7VFZgb0jdwmg97Q15PFplfuIGqb4f5B8Lcr0Z5YW0ktDyIHVczlAbcg3DGcJPkfPXie0w27mI1bOMW5Vm_huiCYXlCASaUo0RQRNkZKYKRIt123fsYAtg4qEN2gf4hTVhqh_gdcp5-3Ds_KSlACELRozuAJ7vMqmK9SsuSiH8dU38QO7fvy2wNhC2-YrsGwbaOOk70gqAxTHSnqMoj6wWlU"/>
+</div>
+<div class="font-label-sm uppercase text-on-surface">Jameson Sterling</div>
+<div class="font-body-md text-outline">Chief Technology Officer</div>
+</div>
+<div class="mt-24">
+<button class="bg-primary text-on-primary px-12 py-4 font-label-sm uppercase tracking-widest hover:opacity-90 transition-all ambient-shadow">
+                        Discuss Your Intelligence Roadmap
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-50 dark:bg-stone-950 border-t border-stone-200 dark:border-stone-900">
+<div class="max-w-7xl mx-auto py-20 px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-lg font-semibold text-stone-900 dark:text-stone-100 font-noto-serif uppercase tracking-widest">AURELIAN AI</div>
+<div class="flex flex-wrap justify-center gap-x-12 gap-y-4">
+<a class="font-noto-serif text-sm uppercase tracking-widest text-stone-400 dark:text-stone-600 hover:text-yellow-600 dark:hover:text-yellow-500 transition-colors" href="#">Privacy Policy</a>
+<a class="font-noto-serif text-sm uppercase tracking-widest text-stone-400 dark:text-stone-600 hover:text-yellow-600 dark:hover:text-yellow-500 transition-colors" href="#">Terms of Service</a>
+<a class="font-noto-serif text-sm uppercase tracking-widest text-stone-400 dark:text-stone-600 hover:text-yellow-600 dark:hover:text-yellow-500 transition-colors" href="#">Executive Briefing</a>
+<a class="font-noto-serif text-sm uppercase tracking-widest text-stone-400 dark:text-stone-600 hover:text-yellow-600 dark:hover:text-yellow-500 transition-colors" href="#">Contact</a>
+</div>
+<div class="font-noto-serif text-sm uppercase tracking-widest text-stone-400 dark:text-stone-600">
+                © 2024 AURELIAN AI. ARCHITECTING INTELLIGENCE.
+            </div>
+</div>
+</footer>
+</body></html>
